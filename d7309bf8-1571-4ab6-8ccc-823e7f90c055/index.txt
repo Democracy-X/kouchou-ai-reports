@@ -1,0 +1,2213 @@
+1:"$Sreact.fragment"
+2:I[8708,["315","static/chunks/315-19ca0205aa2fdd55.js","458","static/chunks/458-4db2abcd82f4c9c6.js","124","static/chunks/124-8b6d8ff5759d10e8.js","893","static/chunks/893-b9a66611845054ef.js","177","static/chunks/app/layout-95b7119291bad279.js"],"Provider"]
+3:I[87555,[],""]
+4:I[31295,[],""]
+5:I[32176,["315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","335","static/chunks/app/%5Bslug%5D/error-a802457068253cdc.js"],"default"]
+6:I[6874,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],""]
+7:I[38567,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Button"]
+9:I[59665,[],"OutletBoundary"]
+c:I[59665,[],"ViewportBoundary"]
+e:I[59665,[],"MetadataBoundary"]
+10:I[26614,[],""]
+:HL["/kouchou-ai-reports/_next/static/css/a63443551c7d7d9f.css","style"]
+0:{"P":null,"b":"ZXTQEQ8iPWggY90wvFhkl","p":"/kouchou-ai-reports","c":["","d7309bf8-1571-4ab6-8ccc-823e7f90c055",""],"i":false,"f":[[["",{"children":[["slug","d7309bf8-1571-4ab6-8ccc-823e7f90c055","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kouchou-ai-reports/_next/static/css/a63443551c7d7d9f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"suppressHydrationWarning":true,"lang":"ja","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&display=swap","rel":"stylesheet"}],["$","link",null,{"rel":"icon","href":"/kouchou-ai-reports/meta/icon.png","sizes":"any"}],false]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":[["slug","d7309bf8-1571-4ab6-8ccc-823e7f90c055","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","p",null,{"children":"ページが見つかりませんでした"}],["$","$L6",null,{"href":"/","children":["$","$L7",null,{"children":"トップに戻る"}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8","$undefined",null,["$","$L9",null,{"children":["$La","$Lb",null]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","56lXfS33KWyXLprq4ODMi",{"children":[["$","$Lc",null,{"children":"$Ld"}],null]}],["$","$Le",null,{"children":"$Lf"}]]}],false]],"m":"$undefined","G":["$10","$undefined"],"s":false,"S":true}
+d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+a:null
+11:I[73811,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Header"]
+12:I[81068,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Box"]
+13:I[17921,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Heading"]
+14:I[90310,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Text"]
+15:I[7684,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Icon"]
+16:I[4618,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"ClientContainer"]
+22:I[91925,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Analysis"]
+23:I[91548,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Separator"]
+25:I[18607,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"Footer"]
+17:T190e,import concurrent.futures
+import json
+import logging
+import re
+
+import pandas as pd
+from pydantic import BaseModel, Field
+from tqdm import tqdm
+
+from services.llm import request_to_chat_ai
+from services.parse_json_list import parse_extraction_response
+from utils import update_progress
+
+COMMA_AND_SPACE_AND_RIGHT_BRACKET = re.compile(r",\s*(\])")
+
+
+class ExtractionResponse(BaseModel):
+    extractedOpinionList: list[str] = Field(..., description="抽出した意見のリスト")
+
+
+def _validate_property_columns(property_columns: list[str], comments: pd.DataFrame) -> None:
+    if not all(property in comments.columns for property in property_columns):
+        raise ValueError(f"Properties {property_columns} not found in comments. Columns are {comments.columns}")
+
+
+def extraction(config):
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/args.csv"
+    model = config["extraction"]["model"]
+    prompt = config["extraction"]["prompt"]
+    workers = config["extraction"]["workers"]
+    limit = config["extraction"]["limit"]
+    property_columns = config["extraction"]["properties"]
+
+    if "provider" not in config:
+        raise RuntimeError("provider is not set")
+    provider = config["provider"]
+
+    # カラム名だけを読み込み、必要なカラムが含まれているか確認する
+    comments = pd.read_csv(f"inputs/{config['input']}.csv", nrows=0)
+    _validate_property_columns(property_columns, comments)
+    # エラーが出なかった場合、すべての行を読み込む
+    comments = pd.read_csv(
+        f"inputs/{config['input']}.csv", usecols=["comment-id", "comment-body"] + config["extraction"]["properties"]
+    )
+    comment_ids = (comments["comment-id"].values)[:limit]
+    comments.set_index("comment-id", inplace=True)
+    results = pd.DataFrame()
+    update_progress(config, total=len(comment_ids))
+
+    argument_map = {}
+    relation_rows = []
+
+    for i in tqdm(range(0, len(comment_ids), workers)):
+        batch = comment_ids[i : i + workers]
+        batch_inputs = [comments.loc[id]["comment-body"] for id in batch]
+        batch_results = extract_batch(
+            batch_inputs, prompt, model, workers, provider, config.get("local_llm_address"), config
+        )
+
+        for comment_id, extracted_args in zip(batch, batch_results, strict=False):
+            for j, arg in enumerate(extracted_args):
+                if arg not in argument_map:
+                    # argumentテーブルに追加
+                    arg_id = f"A{comment_id}_{j}"
+                    argument = arg
+                    argument_map[arg] = {
+                        "arg-id": arg_id,
+                        "argument": argument,
+                    }
+                else:
+                    arg_id = argument_map[arg]["arg-id"]
+
+                # relationテーブルにcommentとargの関係を追加
+                relation_row = {
+                    "arg-id": arg_id,
+                    "comment-id": comment_id,
+                }
+                relation_rows.append(relation_row)
+
+        update_progress(config, incr=len(batch))
+
+    # DataFrame化
+    results = pd.DataFrame(argument_map.values())
+    relation_df = pd.DataFrame(relation_rows)
+
+    if results.empty:
+        raise RuntimeError("result is empty, maybe bad prompt")
+
+    results.to_csv(path, index=False)
+    # comment-idとarg-idの関係を保存
+    relation_df.to_csv(f"outputs/{dataset}/relations.csv", index=False)
+
+
+logging.basicConfig(level=logging.ERROR)
+
+
+def extract_batch(batch, prompt, model, workers, provider="openai", local_llm_address=None, config=None):
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
+        futures_with_index = [
+            (i, executor.submit(extract_arguments, input, prompt, model, provider, local_llm_address))
+            for i, input in enumerate(batch)
+        ]
+
+        done, not_done = concurrent.futures.wait([f for _, f in futures_with_index], timeout=30)
+        results = [[] for _ in range(len(batch))]
+        total_token_input = 0
+        total_token_output = 0
+        total_token_usage = 0
+
+        for _, future in futures_with_index:
+            if future in not_done and not future.cancelled():
+                future.cancel()
+
+        for i, future in futures_with_index:
+            if future in done:
+                try:
+                    result = future.result()
+                    if isinstance(result, tuple) and len(result) == 4:
+                        items, token_input, token_output, token_total = result
+                        results[i] = items
+                        total_token_input += token_input
+                        total_token_output += token_output
+                        total_token_usage += token_total
+                    else:
+                        results[i] = result
+                except Exception as e:
+                    logging.error(f"Task {future} failed with error: {e}")
+                    results[i] = []
+
+        if config is not None:
+            config["total_token_usage"] = config.get("total_token_usage", 0) + total_token_usage
+            config["token_usage_input"] = config.get("token_usage_input", 0) + total_token_input
+            config["token_usage_output"] = config.get("token_usage_output", 0) + total_token_output
+            print(
+                f"Extraction batch: input={total_token_input}, output={total_token_output}, total={total_token_usage} tokens"
+            )
+
+        return results
+
+
+def extract_arguments(input, prompt, model, provider="openai", local_llm_address=None):
+    messages = [
+        {"role": "system", "content": prompt},
+        {"role": "user", "content": input},
+    ]
+    try:
+        response, token_input, token_output, token_total = request_to_chat_ai(
+            messages=messages,
+            model=model,
+            is_json=False,
+            json_schema=ExtractionResponse,
+            provider=provider,
+            local_llm_address=local_llm_address,
+        )
+        items = parse_extraction_response(response)
+        items = list(filter(None, items))  # omit empty strings
+        return items, token_input, token_output, token_total
+    except json.decoder.JSONDecodeError as e:
+        print("JSON error:", e)
+        print("Input was:", input)
+        print("Response was:", response)
+        print("Silently giving up on trying to generate valid list.")
+        return []
+18:T1149,"""Cluster the arguments using UMAP + HDBSCAN and GPT-4."""
+
+from importlib import import_module
+
+import numpy as np
+import pandas as pd
+import scipy.cluster.hierarchy as sch
+from sklearn.cluster import KMeans
+
+
+def hierarchical_clustering(config):
+    UMAP = import_module("umap").UMAP
+
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/hierarchical_clusters.csv"
+    arguments_df = pd.read_csv(f"outputs/{dataset}/args.csv", usecols=["arg-id", "argument"])
+    embeddings_df = pd.read_pickle(f"outputs/{dataset}/embeddings.pkl")
+    embeddings_array = np.asarray(embeddings_df["embedding"].values.tolist())
+    cluster_nums = config["hierarchical_clustering"]["cluster_nums"]
+
+    n_samples = embeddings_array.shape[0]
+    # デフォルト設定は15
+    default_n_neighbors = 15
+
+    # テスト等サンプルが少なすぎる場合、n_neighborsの設定値を下げる
+    if n_samples <= default_n_neighbors:
+        n_neighbors = max(2, n_samples - 1)  # 最低2以上
+    else:
+        n_neighbors = default_n_neighbors
+
+    umap_model = UMAP(random_state=42, n_components=2, n_neighbors=n_neighbors)
+    # TODO 詳細エラーメッセージを加える
+    # 以下のエラーの場合、おそらく元の意見件数が少なすぎることが原因
+    # TypeError: Cannot use scipy.linalg.eigh for sparse A with k >= N. Use scipy.linalg.eigh(A.toarray()) or reduce k.
+    umap_embeds = umap_model.fit_transform(embeddings_array)
+
+    cluster_results = hierarchical_clustering_embeddings(
+        umap_embeds=umap_embeds,
+        cluster_nums=cluster_nums,
+    )
+    result_df = pd.DataFrame(
+        {
+            "arg-id": arguments_df["arg-id"],
+            "argument": arguments_df["argument"],
+            "x": umap_embeds[:, 0],
+            "y": umap_embeds[:, 1],
+        }
+    )
+
+    for cluster_level, final_labels in enumerate(cluster_results.values(), start=1):
+        result_df[f"cluster-level-{cluster_level}-id"] = [f"{cluster_level}_{label}" for label in final_labels]
+
+    result_df.to_csv(path, index=False)
+
+
+def generate_cluster_count_list(min_clusters: int, max_clusters: int):
+    cluster_counts = []
+    current = min_clusters
+    cluster_counts.append(current)
+
+    if min_clusters == max_clusters:
+        return cluster_counts
+
+    while True:
+        next_double = current * 2
+        next_triple = current * 3
+
+        if next_double >= max_clusters:
+            if cluster_counts[-1] != max_clusters:
+                cluster_counts.append(max_clusters)
+            break
+
+        # 次の倍はまだ max_clusters に収まるが、3倍だと超える
+        # -> (次の倍は細かすぎるので)スキップして max_clusters に飛ぶ
+        if next_triple > max_clusters:
+            cluster_counts.append(max_clusters)
+            break
+
+        cluster_counts.append(next_double)
+        current = next_double
+
+    return cluster_counts
+
+
+def merge_clusters_with_hierarchy(
+    cluster_centers: np.ndarray,
+    kmeans_labels: np.ndarray,
+    umap_array: np.ndarray,
+    n_cluster_cut: int,
+):
+    Z = sch.linkage(cluster_centers, method="ward")
+    cluster_labels_merged = sch.fcluster(Z, t=n_cluster_cut, criterion="maxclust")
+
+    n_samples = umap_array.shape[0]
+    final_labels = np.zeros(n_samples, dtype=int)
+
+    for i in range(n_samples):
+        original_label = kmeans_labels[i]
+        final_labels[i] = cluster_labels_merged[original_label]
+
+    return final_labels
+
+
+def hierarchical_clustering_embeddings(
+    umap_embeds,
+    cluster_nums,
+):
+    # 最大分割数でクラスタリングを実施
+    print("start initial clustering")
+    initial_cluster_num = cluster_nums[-1]
+    kmeans_model = KMeans(n_clusters=initial_cluster_num, random_state=42)
+    kmeans_model.fit(umap_embeds)
+    print("end initial clustering")
+
+    results = {}
+    print("start hierarchical clustering")
+    cluster_nums.sort()
+    print(cluster_nums)
+    for n_cluster_cut in cluster_nums[:-1]:
+        print("n_cluster_cut: ", n_cluster_cut)
+        final_labels = merge_clusters_with_hierarchy(
+            cluster_centers=kmeans_model.cluster_centers_,
+            kmeans_labels=kmeans_model.labels_,
+            umap_array=umap_embeds,
+            n_cluster_cut=n_cluster_cut,
+        )
+        results[n_cluster_cut] = final_labels
+
+    results[initial_cluster_num] = kmeans_model.labels_
+    print("end hierarchical clustering")
+
+    return results
+19:T1bf8,import json
+from concurrent.futures import ThreadPoolExecutor
+from functools import partial
+from typing import TypedDict
+
+import pandas as pd
+from pydantic import BaseModel, Field
+
+from services.llm import request_to_chat_ai
+
+
+class LabellingResult(TypedDict):
+    """各クラスタのラベリング結果を表す型"""
+
+    cluster_id: str  # クラスタのID
+    label: str  # クラスタのラベル名
+    description: str  # クラスタの説明文
+
+
+def hierarchical_initial_labelling(config: dict) -> None:
+    """階層的クラスタリングの初期ラベリングを実行する
+
+    Args:
+        config: 設定情報を含む辞書
+            - output_dir: 出力ディレクトリ名
+            - hierarchical_initial_labelling: 初期ラベリングの設定
+                - sampling_num: サンプリング数
+                - prompt: LLMへのプロンプト
+                - model: 使用するLLMモデル名
+                - workers: 並列処理のワーカー数
+            - provider: LLMプロバイダー
+    """
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/hierarchical_initial_labels.csv"
+    clusters_argument_df = pd.read_csv(f"outputs/{dataset}/hierarchical_clusters.csv")
+
+    cluster_id_columns = [col for col in clusters_argument_df.columns if col.startswith("cluster-level-")]
+    initial_cluster_id_column = cluster_id_columns[-1]
+    sampling_num = config["hierarchical_initial_labelling"]["sampling_num"]
+    initial_labelling_prompt = config["hierarchical_initial_labelling"]["prompt"]
+    model = config["hierarchical_initial_labelling"]["model"]
+    workers = config["hierarchical_initial_labelling"]["workers"]
+
+    # トークン使用量を追跡するための変数を初期化
+    config["total_token_usage"] = config.get("total_token_usage", 0)
+
+    initial_label_df = initial_labelling(
+        initial_labelling_prompt,
+        clusters_argument_df,
+        sampling_num,
+        model,
+        workers,
+        config["provider"],
+        config.get("local_llm_address"),
+        config,  # configを渡して、トークン使用量を累積できるようにする
+    )
+    print("start initial labelling")
+    initial_clusters_argument_df = clusters_argument_df.merge(
+        initial_label_df,
+        left_on=initial_cluster_id_column,
+        right_on="cluster_id",
+        how="left",
+    ).rename(
+        columns={
+            "label": f"{initial_cluster_id_column.replace('-id', '')}-label",
+            "description": f"{initial_cluster_id_column.replace('-id', '')}-description",
+        }
+    )
+    print("end initial labelling")
+    initial_clusters_argument_df.to_csv(path, index=False)
+
+
+def initial_labelling(
+    prompt: str,
+    clusters_df: pd.DataFrame,
+    sampling_num: int,
+    model: str,
+    workers: int,
+    provider: str = "openai",
+    local_llm_address: str | None = None,
+    config: dict | None = None,  # configを追加
+) -> pd.DataFrame:
+    """各クラスタに対して初期ラベリングを実行する
+
+    Args:
+        prompt: LLMへのプロンプト
+        clusters_df: クラスタリング結果のDataFrame
+        sampling_num: 各クラスタからサンプリングする意見の数
+        model: 使用するLLMモデル名
+        workers: 並列処理のワーカー数
+        provider: LLMプロバイダー
+        local_llm_address: ローカルLLMのアドレス
+        config: 設定情報を含む辞書（トークン使用量の累積に使用）
+
+    Returns:
+        各クラスタのラベリング結果を含むDataFrame
+    """
+    cluster_columns = [col for col in clusters_df.columns if col.startswith("cluster-level-")]
+    initial_cluster_column = cluster_columns[-1]
+    cluster_ids = clusters_df[initial_cluster_column].unique()
+    process_func = partial(
+        process_initial_labelling,
+        df=clusters_df,
+        prompt=prompt,
+        sampling_num=sampling_num,
+        target_column=initial_cluster_column,
+        model=model,
+        provider=provider,
+        local_llm_address=local_llm_address,
+        config=config,  # configを渡す
+    )
+    with ThreadPoolExecutor(max_workers=workers) as executor:
+        results = list(executor.map(process_func, cluster_ids))
+    return pd.DataFrame(results)
+
+
+class LabellingFromat(BaseModel):
+    """ラベリング結果のフォーマットを定義する"""
+
+    label: str = Field(..., description="クラスタのラベル名")
+    description: str = Field(..., description="クラスタの説明文")
+
+
+def process_initial_labelling(
+    cluster_id: str,
+    df: pd.DataFrame,
+    prompt: str,
+    sampling_num: int,
+    target_column: str,
+    model: str,
+    provider: str = "openai",
+    local_llm_address: str | None = None,
+    config: dict | None = None,  # configを追加
+) -> LabellingResult:
+    """個別のクラスタに対してラベリングを実行する
+
+    Args:
+        cluster_id: 処理対象のクラスタID
+        df: クラスタリング結果のDataFrame
+        prompt: LLMへのプロンプト
+        sampling_num: サンプリングする意見の数
+        target_column: クラスタIDが格納されている列名
+        model: 使用するLLMモデル名
+        provider: LLMプロバイダー
+        local_llm_address: ローカルLLMのアドレス
+        config: 設定情報を含む辞書（トークン使用量の累積に使用）
+
+    Returns:
+        クラスタのラベリング結果
+    """
+    cluster_data = df[df[target_column] == cluster_id]
+    sampling_num = min(sampling_num, len(cluster_data))
+    cluster = cluster_data.sample(sampling_num)
+    input = "\n".join(cluster["argument"].values)
+    messages = [
+        {"role": "system", "content": prompt},
+        {"role": "user", "content": input},
+    ]
+    try:
+        response_text, token_input, token_output, token_total = request_to_chat_ai(
+            messages=messages,
+            model=model,
+            provider=provider,
+            json_schema=LabellingFromat,
+            local_llm_address=local_llm_address,
+        )
+
+        # トークン使用量を累積（configが渡されている場合）
+        if config is not None:
+            config["total_token_usage"] = config.get("total_token_usage", 0) + token_total
+            config["token_usage_input"] = config.get("token_usage_input", 0) + token_input
+            config["token_usage_output"] = config.get("token_usage_output", 0) + token_output
+
+        response_json = json.loads(response_text) if isinstance(response_text, str) else response_text
+        return LabellingResult(
+            cluster_id=cluster_id,
+            label=response_json.get("label", "エラーでラベル名が取得できませんでした"),
+            description=response_json.get("description", "エラーで解説が取得できませんでした"),
+        )
+    except Exception as e:
+        print(e)
+        return LabellingResult(
+            cluster_id=cluster_id,
+            label="エラーでラベル名が取得できませんでした",
+            description="エラーで解説が取得できませんでした",
+        )
+1a:T333d,import json
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
+from functools import partial
+
+import numpy as np
+import pandas as pd
+from pydantic import BaseModel, Field
+from tqdm import tqdm
+
+from services.llm import request_to_chat_ai
+
+
+@dataclass
+class ClusterColumns:
+    """同一階層のクラスター関連のカラム名を管理するクラス"""
+
+    id: str
+    label: str
+    description: str
+
+    @classmethod
+    def from_id_column(cls, id_column: str) -> "ClusterColumns":
+        """ID列名から関連するカラム名を生成"""
+        return cls(
+            id=id_column,
+            label=id_column.replace("-id", "-label"),
+            description=id_column.replace("-id", "-description"),
+        )
+
+
+@dataclass
+class ClusterValues:
+    """対象クラスタのlabel/descriptionを管理するクラス"""
+
+    label: str
+    description: str
+
+    def to_prompt_text(self) -> str:
+        return f"- {self.label}: {self.description}"
+
+
+def hierarchical_merge_labelling(config: dict) -> None:
+    """階層的クラスタリングの結果に対してマージラベリングを実行する
+
+    Args:
+        config: 設定情報を含む辞書
+            - output_dir: 出力ディレクトリ名
+            - hierarchical_merge_labelling: マージラベリングの設定
+                - sampling_num: サンプリング数
+                - prompt: LLMへのプロンプト
+                - model: 使用するLLMモデル名
+                - workers: 並列処理のワーカー数
+            - provider: LLMプロバイダー
+    """
+    dataset = config["output_dir"]
+    merge_path = f"outputs/{dataset}/hierarchical_merge_labels.csv"
+    clusters_df = pd.read_csv(f"outputs/{dataset}/hierarchical_initial_labels.csv")
+
+    cluster_id_columns: list[str] = _filter_id_columns(clusters_df.columns)
+    # ボトムクラスタのラベル・説明とクラスタid付きの各argumentを入力し、各階層のクラスタラベル・説明を生成し、argumentに付けたdfを作成
+    merge_result_df = merge_labelling(
+        clusters_df=clusters_df,
+        cluster_id_columns=sorted(cluster_id_columns, reverse=True),
+        config=config,
+    )
+    # 上記のdfから各クラスタのlevel, id, label, description, valueを取得してdfを作成
+    melted_df = melt_cluster_data(merge_result_df)
+    # 上記のdfに親子関係を追加
+    parent_child_df = _build_parent_child_mapping(merge_result_df, cluster_id_columns)
+    melted_df = melted_df.merge(parent_child_df, on=["level", "id"], how="left")
+    density_df = calculate_cluster_density(melted_df, config)
+    density_df.to_csv(merge_path, index=False)
+
+
+def _build_parent_child_mapping(df: pd.DataFrame, cluster_id_columns: list[str]):
+    """クラスタ間の親子関係をマッピングする
+
+    Args:
+        df: クラスタリング結果のDataFrame
+        cluster_id_columns: クラスタIDのカラム名のリスト
+
+    Returns:
+        親子関係のマッピング情報を含むDataFrame
+    """
+    results = []
+    top_cluster_column = cluster_id_columns[0]
+    top_cluster_values = df[top_cluster_column].unique()
+    for c in top_cluster_values:
+        results.append(
+            {
+                "level": 1,
+                "id": c,
+                "parent": "0",  # aggregationで追加する全体クラスタのid
+            }
+        )
+
+    for idx in range(len(cluster_id_columns) - 1):
+        current_column = cluster_id_columns[idx]
+        children_column = cluster_id_columns[idx + 1]
+        current_level = current_column.replace("-id", "").replace("cluster-level-", "")
+        # 現在のレベルのクラスタid
+        current_cluster_values = df[current_column].unique()
+        for current_id in current_cluster_values:
+            children_ids = df.loc[df[current_column] == current_id, children_column].unique()
+            for child_id in children_ids:
+                results.append(
+                    {
+                        "level": int(current_level) + 1,
+                        "id": child_id,
+                        "parent": current_id,
+                    }
+                )
+    return pd.DataFrame(results)
+
+
+def _filter_id_columns(columns: list[str]) -> list[str]:
+    """クラスタIDのカラム名をフィルタリングする
+
+    Args:
+        columns: 全カラム名のリスト
+
+    Returns:
+        クラスタIDのカラム名のリスト
+    """
+    return [col for col in columns if col.startswith("cluster-level-") and col.endswith("-id")]
+
+
+def melt_cluster_data(df: pd.DataFrame) -> pd.DataFrame:
+    """クラスタデータを行形式に変換する
+
+    cluster-level-n-(id|label|description) を行形式 (level, id, label, description, value) にまとめる。
+    [cluster-level-n-id, cluster-level-n-label, cluster-level-n-description] を [level, id, label, description, value(件数)] に変換する。
+
+    Args:
+        df: クラスタリング結果のDataFrame
+
+    Returns:
+        行形式に変換されたDataFrame
+    """
+    id_columns: list[str] = _filter_id_columns(df.columns)
+    levels: set[int] = {int(col.replace("cluster-level-", "").replace("-id", "")) for col in id_columns}
+    all_rows: list[dict] = []
+
+    # levelごとに各クラスタの出現件数を集計・縦持ちにする
+    for level in levels:
+        cluster_columns = ClusterColumns.from_id_column(f"cluster-level-{level}-id")
+        # クラスタidごとの件数集計
+        level_count_df = df.groupby(cluster_columns.id).size().reset_index(name="value")
+
+        level_unique_val_df = df[
+            [cluster_columns.id, cluster_columns.label, cluster_columns.description]
+        ].drop_duplicates()
+        level_unique_val_df = level_unique_val_df.merge(level_count_df, on=cluster_columns.id, how="left")
+        level_unique_vals = [
+            {
+                "level": level,
+                "id": row[cluster_columns.id],
+                "label": row[cluster_columns.label],
+                "description": row[cluster_columns.description],
+                "value": row["value"],
+            }
+            for _, row in level_unique_val_df.iterrows()
+        ]
+        all_rows.extend(level_unique_vals)
+    return pd.DataFrame(all_rows)
+
+
+def merge_labelling(clusters_df: pd.DataFrame, cluster_id_columns: list[str], config) -> pd.DataFrame:
+    """階層的なクラスタのマージラベリングを実行する
+
+    Args:
+        clusters_df: クラスタリング結果のDataFrame
+        cluster_id_columns: クラスタIDのカラム名のリスト
+        config: 設定情報を含む辞書
+
+    Returns:
+        マージラベリング結果を含むDataFrame
+    """
+    for idx in tqdm(range(len(cluster_id_columns) - 1)):
+        previous_columns = ClusterColumns.from_id_column(cluster_id_columns[idx])
+        current_columns = ClusterColumns.from_id_column(cluster_id_columns[idx + 1])
+
+        process_fn = partial(
+            process_merge_labelling,
+            result_df=clusters_df,
+            current_columns=current_columns,
+            previous_columns=previous_columns,
+            config=config,
+        )
+
+        current_cluster_ids = sorted(clusters_df[current_columns.id].unique())
+        with ThreadPoolExecutor(max_workers=config["hierarchical_merge_labelling"]["workers"]) as executor:
+            responses = list(
+                tqdm(
+                    executor.map(process_fn, current_cluster_ids),
+                    total=len(current_cluster_ids),
+                )
+            )
+
+        current_result_df = pd.DataFrame(responses)
+        clusters_df = clusters_df.merge(current_result_df, on=[current_columns.id])
+    return clusters_df
+
+
+class LabellingFromat(BaseModel):
+    """ラベリング結果のフォーマットを定義する"""
+
+    label: str = Field(..., description="クラスタのラベル名")
+    description: str = Field(..., description="クラスタの説明文")
+
+
+def process_merge_labelling(
+    target_cluster_id: str,
+    result_df: pd.DataFrame,
+    current_columns: ClusterColumns,
+    previous_columns: ClusterColumns,
+    config,
+):
+    """個別のクラスタに対してマージラベリングを実行する
+
+    Args:
+        target_cluster_id: 処理対象のクラスタID
+        result_df: クラスタリング結果のDataFrame
+        current_columns: 現在のレベルのカラム情報
+        previous_columns: 前のレベルのカラム情報
+        config: 設定情報を含む辞書
+
+    Returns:
+        マージラベリング結果を含む辞書
+    """
+
+    def filter_previous_values(df: pd.DataFrame, previous_columns: ClusterColumns) -> list[ClusterValues]:
+        """前のレベルのクラスタ情報を取得する"""
+        previous_records = df[df[current_columns.id] == target_cluster_id][
+            [previous_columns.label, previous_columns.description]
+        ].drop_duplicates()
+        previous_values = [
+            ClusterValues(
+                label=row[previous_columns.label],
+                description=row[previous_columns.description],
+            )
+            for _, row in previous_records.iterrows()
+        ]
+        return previous_values
+
+    previous_values = filter_previous_values(result_df, previous_columns)
+    if len(previous_values) == 1:
+        return {
+            current_columns.id: target_cluster_id,
+            current_columns.label: previous_values[0].label,
+            current_columns.description: previous_values[0].description,
+        }
+    elif len(previous_values) == 0:
+        raise ValueError(f"クラスタ {target_cluster_id} には前のレベルのクラスタが存在しません。")
+
+    current_cluster_data = result_df[result_df[current_columns.id] == target_cluster_id]
+    sampling_num = min(
+        config["hierarchical_merge_labelling"]["sampling_num"],
+        len(current_cluster_data),
+    )
+    sampled_data = current_cluster_data.sample(sampling_num)
+    sampled_argument_text = "\n".join(sampled_data["argument"].values)
+    cluster_text = "\n".join([value.to_prompt_text() for value in previous_values])
+    messages = [
+        {"role": "system", "content": config["hierarchical_merge_labelling"]["prompt"]},
+        {
+            "role": "user",
+            "content": "クラスタラベル\n" + cluster_text + "\n" + "クラスタの意見\n" + sampled_argument_text,
+        },
+    ]
+    try:
+        response_text, token_input, token_output, token_total = request_to_chat_ai(
+            messages=messages,
+            model=config["hierarchical_merge_labelling"]["model"],
+            json_schema=LabellingFromat,
+            provider=config["provider"],
+            local_llm_address=config.get("local_llm_address"),
+        )
+
+        config["total_token_usage"] = config.get("total_token_usage", 0) + token_total
+        config["token_usage_input"] = config.get("token_usage_input", 0) + token_input
+        config["token_usage_output"] = config.get("token_usage_output", 0) + token_output
+        print(f"Merge labelling: input={token_input}, output={token_output}, total={token_total} tokens")
+
+        response_json = json.loads(response_text) if isinstance(response_text, str) else response_text
+        return {
+            current_columns.id: target_cluster_id,
+            current_columns.label: response_json.get("label", "エラーでラベル名が取得できませんでした"),
+            current_columns.description: response_json.get("description", "エラーで解説が取得できませんでした"),
+        }
+    except Exception as e:
+        print(f"エラーが発生しました: {e}")
+        return {
+            current_columns.id: target_cluster_id,
+            current_columns.label: "エラーでラベル名が取得できませんでした",
+            current_columns.description: "エラーで解説が取得できませんでした",
+        }
+
+
+def calculate_cluster_density(melted_df: pd.DataFrame, config: dict):
+    """クラスタ内の密度計算"""
+    hierarchical_cluster_df = pd.read_csv(f"outputs/{config['output_dir']}/hierarchical_clusters.csv")
+
+    densities = []
+    for level, c_id in zip(melted_df["level"], melted_df["id"], strict=False):
+        cluster_embeds = hierarchical_cluster_df[hierarchical_cluster_df[f"cluster-level-{level}-id"] == c_id][
+            ["x", "y"]
+        ].values
+        density = calculate_density(cluster_embeds)
+        densities.append(density)
+
+    # 密度のランクを計算
+    melted_df["density"] = densities
+    melted_df["density_rank"] = melted_df.groupby("level")["density"].rank(ascending=False, method="first")
+    melted_df["density_rank_percentile"] = melted_df.groupby("level")["density_rank"].transform(lambda x: x / len(x))
+    return melted_df
+
+
+def calculate_density(embeds: np.ndarray):
+    """平均距離に基づいて密度を計算"""
+    center = np.mean(embeds, axis=0)
+    distances = np.linalg.norm(embeds - center, axis=1)
+    avg_distance = np.mean(distances)
+    density = 1 / (avg_distance + 1e-10)
+    return density
+1b:Ta48,"""Create summaries for the clusters."""
+
+import json
+import re
+
+import pandas as pd
+from pydantic import BaseModel, Field
+
+from services.llm import request_to_chat_ai
+
+
+class OverviewResponse(BaseModel):
+    summary: str = Field(..., description="クラスターの全体的な要約")
+
+
+def hierarchical_overview(config):
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/hierarchical_overview.txt"
+
+    hierarchical_label_df = pd.read_csv(f"outputs/{dataset}/hierarchical_merge_labels.csv")
+
+    prompt = config["hierarchical_overview"]["prompt"]
+    model = config["hierarchical_overview"]["model"]
+
+    # TODO: level1で固定にしているが、設定で変えられるようにする
+    target_level = 1
+    target_records = hierarchical_label_df[hierarchical_label_df["level"] == target_level]
+    ids = target_records["id"].to_list()
+    labels = target_records["label"].to_list()
+    descriptions = target_records["description"].to_list()
+    target_records.set_index("id", inplace=True)
+
+    input_text = ""
+    for i, _ in enumerate(ids):
+        input_text += f"# Cluster {i}/{len(ids)}: {labels[i]}\n\n"
+        input_text += descriptions[i] + "\n\n"
+
+    messages = [{"role": "system", "content": prompt}, {"role": "user", "content": input_text}]
+    response_text, token_input, token_output, token_total = request_to_chat_ai(
+        messages=messages,
+        model=model,
+        provider=config["provider"],
+        local_llm_address=config.get("local_llm_address"),
+        json_schema=OverviewResponse,
+    )
+
+    # トークン使用量を累積
+    config["total_token_usage"] = config.get("total_token_usage", 0) + token_total
+    config["token_usage_input"] = config.get("token_usage_input", 0) + token_input
+    config["token_usage_output"] = config.get("token_usage_output", 0) + token_output
+    print(f"Hierarchical overview: input={token_input}, output={token_output}, total={token_total} tokens")
+
+    try:
+        # structured outputとしてパースできるなら処理する
+        if isinstance(response_text, dict):
+            parsed_response = response_text
+        else:
+            parsed_response = json.loads(response_text)
+
+        with open(path, "w") as file:
+            file.write(parsed_response["summary"])
+
+    except Exception:
+        # thinkタグが出力されるReasoningモデル用に、thinkタグを除去する
+        thinking_removed = re.sub(
+            r"<think\b[^>]*>.*?</think>",
+            "",
+            response_text,
+            flags=re.DOTALL,
+        )
+
+        with open(path, "w") as file:
+            file.write(thinking_removed)
+1c:T3f38,"""Generate a convenient JSON output file."""
+
+import json
+from collections import defaultdict
+from pathlib import Path
+from typing import Any, TypedDict
+
+import numpy as np
+import pandas as pd
+
+ROOT_DIR = Path(__file__).parent.parent.parent.parent
+CONFIG_DIR = ROOT_DIR / "scatter" / "pipeline" / "configs"
+PIPELINE_DIR = ROOT_DIR / "broadlistening" / "pipeline"
+
+
+def json_serialize_numpy(obj: Any) -> Any:
+    """
+    Recursively convert NumPy data types to native Python types for JSON serialization.
+
+    Args:
+        obj: Any Python object which might contain NumPy data types
+
+    Returns:
+        The same object structure with NumPy types converted to Python native types
+    """
+    if isinstance(obj, np.integer):
+        return int(obj)
+    elif isinstance(obj, np.floating):
+        return float(obj)
+    elif isinstance(obj, np.ndarray):
+        return obj.tolist()
+    elif isinstance(obj, dict):
+        return {k: json_serialize_numpy(v) for k, v in obj.items()}
+    elif isinstance(obj, list):
+        return [json_serialize_numpy(item) for item in obj]
+    elif isinstance(obj, tuple):
+        return tuple(json_serialize_numpy(item) for item in obj)
+    else:
+        return obj
+
+
+class Argument(TypedDict):
+    arg_id: str
+    argument: str
+    comment_id: str
+    x: float
+    y: float
+    p: float
+    cluster_ids: list[str]
+    attributes: dict[str, str] | None
+    url: str | None
+
+
+class Cluster(TypedDict):
+    level: int
+    id: str
+    label: str
+    takeaway: str
+    value: int
+    parent: str
+    density_rank_percentile: float | None
+
+
+def hierarchical_aggregation(config) -> bool:
+    try:
+        path = f"outputs/{config['output_dir']}/hierarchical_result.json"
+        results = {
+            "arguments": [],
+            "clusters": [],
+            "comments": {},
+            "propertyMap": {},
+            "translations": {},
+            "overview": "",
+            "config": config,
+        }
+
+        arguments = pd.read_csv(f"outputs/{config['output_dir']}/args.csv")
+        arguments.set_index("arg-id", inplace=True)
+        arg_num = len(arguments)
+        relation_df = pd.read_csv(f"outputs/{config['output_dir']}/relations.csv")
+        comments = pd.read_csv(f"inputs/{config['input']}.csv")
+        clusters = pd.read_csv(f"outputs/{config['output_dir']}/hierarchical_clusters.csv")
+        labels = pd.read_csv(f"outputs/{config['output_dir']}/hierarchical_merge_labels.csv")
+
+        hidden_properties_map: dict[str, list[str]] = config["hierarchical_aggregation"]["hidden_properties"]
+
+        results["arguments"] = _build_arguments(clusters, comments, relation_df, config)
+        results["clusters"] = _build_cluster_value(labels, arg_num)
+
+        # results["comments"] = _build_comments_value(
+        #     comments, arguments, hidden_properties_map
+        # )
+        results["comment_num"] = len(comments)
+        results["translations"] = _build_translations(config)
+        # 属性情報のカラムは、元データに対して指定したカラムとclassificationするカテゴリを合わせたもの
+        results["propertyMap"] = _build_property_map(arguments, comments, hidden_properties_map, config)
+
+        with open(f"outputs/{config['output_dir']}/hierarchical_overview.txt") as f:
+            overview = f.read()
+        print("overview")
+        print(overview)
+        results["overview"] = overview
+
+        # Convert non-serializable NumPy types to native Python types
+        results = json_serialize_numpy(results)
+
+        with open(path, "w") as file:
+            json.dump(results, file, indent=2, ensure_ascii=False)
+        # TODO: サンプリングロジックを実装したいが、現状は全件抽出
+        create_custom_intro(config)
+        if config["is_pubcom"]:
+            add_original_comments(labels, arguments, relation_df, clusters, config)
+        return True
+    except Exception as e:
+        print("error")
+        print(e)
+        return False
+
+
+def create_custom_intro(config):
+    dataset = config["output_dir"]
+    args_path = PIPELINE_DIR / f"outputs/{dataset}/args.csv"
+    comments = pd.read_csv(PIPELINE_DIR / f"inputs/{config['input']}.csv")
+    result_path = PIPELINE_DIR / f"outputs/{dataset}/hierarchical_result.json"
+
+    input_count = len(comments)
+    args_count = len(pd.read_csv(args_path))
+    processed_num = min(input_count, config["extraction"]["limit"])
+
+    print(f"Input count: {input_count}")
+    print(f"Args count: {args_count}")
+
+    # LLMプロバイダーとモデル名の判定
+    def get_llm_provider_display():
+        # configからプロバイダー情報を取得（優先）
+        provider = config.get("provider", "openai")
+        model = config.get("model", "unknown")
+
+        # プロバイダー名をマッピング
+        provider_names = {
+            "openai": "OpenAI API",
+            "azure": "Azure OpenAI API",
+            "openrouter": "OpenRouter API",
+            "local": "Local LLM",
+        }
+
+        provider_name = provider_names.get(provider, f"{provider} API")
+        return f"{provider_name} ({model})"
+
+    llm_provider = get_llm_provider_display()
+
+    base_custom_intro = """{intro}
+分析対象となったデータの件数は{processed_num}件で、これらのデータに対して{llm_provider}を用いて{args_count}件の意見（議論）を抽出し、クラスタリングを行った。
+"""
+
+    intro = config["intro"]
+    custom_intro = base_custom_intro.format(
+        intro=intro, processed_num=processed_num, args_count=args_count, llm_provider=llm_provider
+    )
+
+    with open(result_path) as f:
+        result = json.load(f)
+    result["config"]["intro"] = custom_intro
+    with open(result_path, "w") as f:
+        json.dump(result, f, indent=2, ensure_ascii=False)
+
+
+def add_original_comments(labels, arguments, relation_df, clusters, config):
+    # 大カテゴリ（cluster-level-1）に該当するラベルだけ抽出
+    labels_lv1 = labels[labels["level"] == 1][["id", "label"]].rename(
+        columns={"id": "cluster-level-1-id", "label": "category_label"}
+    )
+
+    # arguments と clusters をマージ（カテゴリ情報付与）
+    merged = arguments.merge(clusters[["arg-id", "cluster-level-1-id"]], on="arg-id").merge(
+        labels_lv1, on="cluster-level-1-id", how="left"
+    )
+
+    # relation_df と結合
+    merged = merged.merge(relation_df, on="arg-id", how="left")
+
+    # 元コメント取得
+    comments = pd.read_csv(PIPELINE_DIR / f"inputs/{config['input']}.csv")
+    comments["comment-id"] = comments["comment-id"].astype(str)
+    merged["comment-id"] = merged["comment-id"].astype(str)
+
+    # 元コメント本文などとマージ
+    final_df = merged.merge(comments, on="comment-id", how="left")
+
+    # 必要カラムのみ整形
+    final_cols = ["comment-id", "comment-body", "arg-id", "argument", "cluster-level-1-id", "category_label"]
+
+    # 基本カラム
+    for col in ["x", "y", "source", "url"]:
+        if col in comments.columns:
+            final_cols.append(col)
+
+    # 属性カラムを追加
+    attribute_columns = []
+    for col in comments.columns:
+        # attributeプレフィックスが付いたカラムを探す
+        if col.startswith("attribute_"):
+            attribute_columns.append(col)
+            final_cols.append(col)
+
+    print(f"属性カラム検出: {attribute_columns}")
+
+    # 必要なカラムだけ選択
+    final_df = final_df[final_cols]
+    final_df = final_df.rename(
+        columns={
+            "cluster-level-1-id": "category_id",
+            "category_label": "category",
+            "arg-id": "arg_id",
+            "argument": "argument",
+            "comment-body": "original-comment",
+        }
+    )
+
+    # 保存
+    final_df.to_csv(PIPELINE_DIR / f"outputs/{config['output_dir']}/final_result_with_comments.csv", index=False)
+
+
+def _build_arguments(
+    clusters: pd.DataFrame, comments: pd.DataFrame, relation_df: pd.DataFrame, config: dict
+) -> list[Argument]:
+    """
+    Build the arguments list including attribute information from original comments
+
+    Args:
+        clusters: DataFrame containing cluster information for each argument
+        comments: DataFrame containing original comments with attribute columns
+        relation_df: DataFrame relating arguments to original comments
+        config: Configuration dictionary containing enable_source_link setting
+    """
+    cluster_columns = [col for col in clusters.columns if col.startswith("cluster-level-") and "id" in col]
+
+    # Prepare for merging with original comments to get attributes
+    comments_copy = comments.copy()
+    comments_copy["comment-id"] = comments_copy["comment-id"].astype(str)
+
+    # Get argument to comment mapping
+    arg_comment_map = {}
+    if "comment-id" in relation_df.columns:
+        relation_df["comment-id"] = relation_df["comment-id"].astype(str)
+        arg_comment_map = dict(zip(relation_df["arg-id"], relation_df["comment-id"], strict=False))
+
+    # Find attribute columns in comments dataframe
+    attribute_columns = [col for col in comments.columns if col.startswith("attribute_")]
+    print(f"属性カラム検出: {attribute_columns}")
+
+    arguments: list[Argument] = []
+    for _, row in clusters.iterrows():
+        cluster_ids = ["0"]
+        for cluster_column in cluster_columns:
+            cluster_ids.append(str(row[cluster_column]))  # Convert to string to ensure serializable
+
+        # Create base argument
+        argument: Argument = {
+            "arg_id": str(row["arg-id"]),  # Convert to string to ensure serializable
+            "argument": str(row["argument"]),
+            "x": float(row["x"]),  # Convert to native float
+            "y": float(row["y"]),  # Convert to native float
+            "p": 0,  # NOTE: 一旦全部0でいれる
+            "cluster_ids": cluster_ids,
+            "attributes": None,
+            "url": None,
+        }
+
+        # Add attributes and URL if available
+        if row["arg-id"] in arg_comment_map:
+            comment_id = arg_comment_map[row["arg-id"]]
+            comment_rows = comments_copy[comments_copy["comment-id"] == comment_id]
+
+            if not comment_rows.empty:
+                comment_row = comment_rows.iloc[0]
+
+                # Add URL if available and enabled
+                if config.get("enable_source_link", False) and "url" in comment_row and comment_row["url"] is not None:
+                    argument["url"] = str(comment_row["url"])
+
+                # Add attributes if available
+                if attribute_columns:
+                    attributes = {}
+                    for attr_col in attribute_columns:
+                        # Remove "attribute_" prefix for cleaner attribute names
+                        attr_name = attr_col[len("attribute_") :]
+                        # Convert potential numpy types to Python native types
+                        attr_value = comment_row.get(attr_col, None)
+                        if attr_value is not None:
+                            if isinstance(attr_value, np.integer):
+                                attr_value = int(attr_value)
+                            elif isinstance(attr_value, np.floating):
+                                attr_value = float(attr_value)
+                            elif isinstance(attr_value, np.ndarray):
+                                attr_value = attr_value.tolist()
+                        attributes[attr_name] = attr_value
+
+                    # Only add non-empty attributes
+                    if any(v is not None for v in attributes.values()):
+                        argument["attributes"] = attributes
+
+        arguments.append(argument)
+    return arguments
+
+
+def _build_cluster_value(melted_labels: pd.DataFrame, total_num: int) -> list[Cluster]:
+    results: list[Cluster] = [
+        Cluster(
+            level=0,
+            id="0",
+            label="全体",
+            takeaway="",
+            value=int(total_num),  # Convert to native int
+            parent="",
+            density_rank_percentile=0,
+        )
+    ]
+
+    for _, melted_label in melted_labels.iterrows():
+        # Convert potential NumPy types to native Python types
+        level = (
+            int(melted_label["level"]) if isinstance(melted_label["level"], int | np.integer) else melted_label["level"]
+        )
+        cluster_id = str(melted_label["id"])
+        label = str(melted_label["label"])
+        takeaway = str(melted_label["description"])
+        value = (
+            int(melted_label["value"]) if isinstance(melted_label["value"], int | np.integer) else melted_label["value"]
+        )
+        parent = str(melted_label.get("parent", "全体"))
+
+        # Handle density_rank_percentile which might be None or a numeric value
+        density_rank = melted_label.get("density_rank_percentile")
+        if density_rank is not None:
+            if isinstance(density_rank, float | np.floating):
+                density_rank = float(density_rank)
+            elif isinstance(density_rank, int | np.integer):
+                density_rank = int(density_rank)
+
+        cluster_value = Cluster(
+            level=level,
+            id=cluster_id,
+            label=label,
+            takeaway=takeaway,
+            value=value,
+            parent=parent,
+            density_rank_percentile=density_rank,
+        )
+        results.append(cluster_value)
+    return results
+
+
+def _build_comments_value(
+    comments: pd.DataFrame,
+    arguments: pd.DataFrame,
+    hidden_properties_map: dict[str, list[str]],
+):
+    comment_dict: dict[str, dict[str, str]] = {}
+    useful_comment_ids = set(arguments["comment-id"].values)
+    for _, row in comments.iterrows():
+        id = row["comment-id"]
+        if id in useful_comment_ids:
+            res = {"comment": row["comment-body"]}
+            should_skip = any(row[prop] in hidden_values for prop, hidden_values in hidden_properties_map.items())
+            if should_skip:
+                continue
+            comment_dict[str(id)] = res
+
+    return comment_dict
+
+
+def _build_translations(config):
+    languages = list(config.get("translation", {}).get("languages", []))
+    if len(languages) > 0:
+        with open(PIPELINE_DIR / f"outputs/{config['output_dir']}/translations.json") as f:
+            translations = f.read()
+        return json.loads(translations)
+    return {}
+
+
+def _build_property_map(
+    arguments: pd.DataFrame, comments: pd.DataFrame, hidden_properties_map: dict[str, list[str]], config: dict
+) -> dict[str, dict[str, str]]:
+    property_columns = list(hidden_properties_map.keys()) + list(config["extraction"]["categories"].keys())
+    property_map = defaultdict(dict)
+
+    # 指定された property_columns が arguments に存在するかチェック
+    missing_cols = [col for col in property_columns if col not in arguments.columns]
+    if missing_cols:
+        raise ValueError(
+            f"指定されたカラム {missing_cols} が args.csv に存在しません。"
+            "設定ファイルaggregation / hidden_propertiesから該当カラムを取り除いてください。"
+        )
+
+    for prop in property_columns:
+        for arg_id, row in arguments.iterrows():
+            # LLMによるcategory classificationがうまく行かず、NaNの場合はNoneにする
+            value = row[prop] if not pd.isna(row[prop]) else None
+
+            # Convert NumPy types to Python native types
+            if value is not None:
+                if isinstance(value, np.integer):
+                    value = int(value)
+                elif isinstance(value, np.floating):
+                    value = float(value)
+                elif isinstance(value, np.ndarray):
+                    value = value.tolist()
+                else:
+                    # Convert any other types to string to ensure serialization
+                    try:
+                        value = str(value)
+                    except Exception as e:
+                        print(f"Error converting value to string: {e}")
+                        value = None
+
+            # Make sure arg_id is string
+            str_arg_id = str(arg_id)
+            property_map[prop][str_arg_id] = value
+
+    return property_map
+1d:T190e,import concurrent.futures
+import json
+import logging
+import re
+
+import pandas as pd
+from pydantic import BaseModel, Field
+from tqdm import tqdm
+
+from services.llm import request_to_chat_ai
+from services.parse_json_list import parse_extraction_response
+from utils import update_progress
+
+COMMA_AND_SPACE_AND_RIGHT_BRACKET = re.compile(r",\s*(\])")
+
+
+class ExtractionResponse(BaseModel):
+    extractedOpinionList: list[str] = Field(..., description="抽出した意見のリスト")
+
+
+def _validate_property_columns(property_columns: list[str], comments: pd.DataFrame) -> None:
+    if not all(property in comments.columns for property in property_columns):
+        raise ValueError(f"Properties {property_columns} not found in comments. Columns are {comments.columns}")
+
+
+def extraction(config):
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/args.csv"
+    model = config["extraction"]["model"]
+    prompt = config["extraction"]["prompt"]
+    workers = config["extraction"]["workers"]
+    limit = config["extraction"]["limit"]
+    property_columns = config["extraction"]["properties"]
+
+    if "provider" not in config:
+        raise RuntimeError("provider is not set")
+    provider = config["provider"]
+
+    # カラム名だけを読み込み、必要なカラムが含まれているか確認する
+    comments = pd.read_csv(f"inputs/{config['input']}.csv", nrows=0)
+    _validate_property_columns(property_columns, comments)
+    # エラーが出なかった場合、すべての行を読み込む
+    comments = pd.read_csv(
+        f"inputs/{config['input']}.csv", usecols=["comment-id", "comment-body"] + config["extraction"]["properties"]
+    )
+    comment_ids = (comments["comment-id"].values)[:limit]
+    comments.set_index("comment-id", inplace=True)
+    results = pd.DataFrame()
+    update_progress(config, total=len(comment_ids))
+
+    argument_map = {}
+    relation_rows = []
+
+    for i in tqdm(range(0, len(comment_ids), workers)):
+        batch = comment_ids[i : i + workers]
+        batch_inputs = [comments.loc[id]["comment-body"] for id in batch]
+        batch_results = extract_batch(
+            batch_inputs, prompt, model, workers, provider, config.get("local_llm_address"), config
+        )
+
+        for comment_id, extracted_args in zip(batch, batch_results, strict=False):
+            for j, arg in enumerate(extracted_args):
+                if arg not in argument_map:
+                    # argumentテーブルに追加
+                    arg_id = f"A{comment_id}_{j}"
+                    argument = arg
+                    argument_map[arg] = {
+                        "arg-id": arg_id,
+                        "argument": argument,
+                    }
+                else:
+                    arg_id = argument_map[arg]["arg-id"]
+
+                # relationテーブルにcommentとargの関係を追加
+                relation_row = {
+                    "arg-id": arg_id,
+                    "comment-id": comment_id,
+                }
+                relation_rows.append(relation_row)
+
+        update_progress(config, incr=len(batch))
+
+    # DataFrame化
+    results = pd.DataFrame(argument_map.values())
+    relation_df = pd.DataFrame(relation_rows)
+
+    if results.empty:
+        raise RuntimeError("result is empty, maybe bad prompt")
+
+    results.to_csv(path, index=False)
+    # comment-idとarg-idの関係を保存
+    relation_df.to_csv(f"outputs/{dataset}/relations.csv", index=False)
+
+
+logging.basicConfig(level=logging.ERROR)
+
+
+def extract_batch(batch, prompt, model, workers, provider="openai", local_llm_address=None, config=None):
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
+        futures_with_index = [
+            (i, executor.submit(extract_arguments, input, prompt, model, provider, local_llm_address))
+            for i, input in enumerate(batch)
+        ]
+
+        done, not_done = concurrent.futures.wait([f for _, f in futures_with_index], timeout=30)
+        results = [[] for _ in range(len(batch))]
+        total_token_input = 0
+        total_token_output = 0
+        total_token_usage = 0
+
+        for _, future in futures_with_index:
+            if future in not_done and not future.cancelled():
+                future.cancel()
+
+        for i, future in futures_with_index:
+            if future in done:
+                try:
+                    result = future.result()
+                    if isinstance(result, tuple) and len(result) == 4:
+                        items, token_input, token_output, token_total = result
+                        results[i] = items
+                        total_token_input += token_input
+                        total_token_output += token_output
+                        total_token_usage += token_total
+                    else:
+                        results[i] = result
+                except Exception as e:
+                    logging.error(f"Task {future} failed with error: {e}")
+                    results[i] = []
+
+        if config is not None:
+            config["total_token_usage"] = config.get("total_token_usage", 0) + total_token_usage
+            config["token_usage_input"] = config.get("token_usage_input", 0) + total_token_input
+            config["token_usage_output"] = config.get("token_usage_output", 0) + total_token_output
+            print(
+                f"Extraction batch: input={total_token_input}, output={total_token_output}, total={total_token_usage} tokens"
+            )
+
+        return results
+
+
+def extract_arguments(input, prompt, model, provider="openai", local_llm_address=None):
+    messages = [
+        {"role": "system", "content": prompt},
+        {"role": "user", "content": input},
+    ]
+    try:
+        response, token_input, token_output, token_total = request_to_chat_ai(
+            messages=messages,
+            model=model,
+            is_json=False,
+            json_schema=ExtractionResponse,
+            provider=provider,
+            local_llm_address=local_llm_address,
+        )
+        items = parse_extraction_response(response)
+        items = list(filter(None, items))  # omit empty strings
+        return items, token_input, token_output, token_total
+    except json.decoder.JSONDecodeError as e:
+        print("JSON error:", e)
+        print("Input was:", input)
+        print("Response was:", response)
+        print("Silently giving up on trying to generate valid list.")
+        return []
+1e:T1149,"""Cluster the arguments using UMAP + HDBSCAN and GPT-4."""
+
+from importlib import import_module
+
+import numpy as np
+import pandas as pd
+import scipy.cluster.hierarchy as sch
+from sklearn.cluster import KMeans
+
+
+def hierarchical_clustering(config):
+    UMAP = import_module("umap").UMAP
+
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/hierarchical_clusters.csv"
+    arguments_df = pd.read_csv(f"outputs/{dataset}/args.csv", usecols=["arg-id", "argument"])
+    embeddings_df = pd.read_pickle(f"outputs/{dataset}/embeddings.pkl")
+    embeddings_array = np.asarray(embeddings_df["embedding"].values.tolist())
+    cluster_nums = config["hierarchical_clustering"]["cluster_nums"]
+
+    n_samples = embeddings_array.shape[0]
+    # デフォルト設定は15
+    default_n_neighbors = 15
+
+    # テスト等サンプルが少なすぎる場合、n_neighborsの設定値を下げる
+    if n_samples <= default_n_neighbors:
+        n_neighbors = max(2, n_samples - 1)  # 最低2以上
+    else:
+        n_neighbors = default_n_neighbors
+
+    umap_model = UMAP(random_state=42, n_components=2, n_neighbors=n_neighbors)
+    # TODO 詳細エラーメッセージを加える
+    # 以下のエラーの場合、おそらく元の意見件数が少なすぎることが原因
+    # TypeError: Cannot use scipy.linalg.eigh for sparse A with k >= N. Use scipy.linalg.eigh(A.toarray()) or reduce k.
+    umap_embeds = umap_model.fit_transform(embeddings_array)
+
+    cluster_results = hierarchical_clustering_embeddings(
+        umap_embeds=umap_embeds,
+        cluster_nums=cluster_nums,
+    )
+    result_df = pd.DataFrame(
+        {
+            "arg-id": arguments_df["arg-id"],
+            "argument": arguments_df["argument"],
+            "x": umap_embeds[:, 0],
+            "y": umap_embeds[:, 1],
+        }
+    )
+
+    for cluster_level, final_labels in enumerate(cluster_results.values(), start=1):
+        result_df[f"cluster-level-{cluster_level}-id"] = [f"{cluster_level}_{label}" for label in final_labels]
+
+    result_df.to_csv(path, index=False)
+
+
+def generate_cluster_count_list(min_clusters: int, max_clusters: int):
+    cluster_counts = []
+    current = min_clusters
+    cluster_counts.append(current)
+
+    if min_clusters == max_clusters:
+        return cluster_counts
+
+    while True:
+        next_double = current * 2
+        next_triple = current * 3
+
+        if next_double >= max_clusters:
+            if cluster_counts[-1] != max_clusters:
+                cluster_counts.append(max_clusters)
+            break
+
+        # 次の倍はまだ max_clusters に収まるが、3倍だと超える
+        # -> (次の倍は細かすぎるので)スキップして max_clusters に飛ぶ
+        if next_triple > max_clusters:
+            cluster_counts.append(max_clusters)
+            break
+
+        cluster_counts.append(next_double)
+        current = next_double
+
+    return cluster_counts
+
+
+def merge_clusters_with_hierarchy(
+    cluster_centers: np.ndarray,
+    kmeans_labels: np.ndarray,
+    umap_array: np.ndarray,
+    n_cluster_cut: int,
+):
+    Z = sch.linkage(cluster_centers, method="ward")
+    cluster_labels_merged = sch.fcluster(Z, t=n_cluster_cut, criterion="maxclust")
+
+    n_samples = umap_array.shape[0]
+    final_labels = np.zeros(n_samples, dtype=int)
+
+    for i in range(n_samples):
+        original_label = kmeans_labels[i]
+        final_labels[i] = cluster_labels_merged[original_label]
+
+    return final_labels
+
+
+def hierarchical_clustering_embeddings(
+    umap_embeds,
+    cluster_nums,
+):
+    # 最大分割数でクラスタリングを実施
+    print("start initial clustering")
+    initial_cluster_num = cluster_nums[-1]
+    kmeans_model = KMeans(n_clusters=initial_cluster_num, random_state=42)
+    kmeans_model.fit(umap_embeds)
+    print("end initial clustering")
+
+    results = {}
+    print("start hierarchical clustering")
+    cluster_nums.sort()
+    print(cluster_nums)
+    for n_cluster_cut in cluster_nums[:-1]:
+        print("n_cluster_cut: ", n_cluster_cut)
+        final_labels = merge_clusters_with_hierarchy(
+            cluster_centers=kmeans_model.cluster_centers_,
+            kmeans_labels=kmeans_model.labels_,
+            umap_array=umap_embeds,
+            n_cluster_cut=n_cluster_cut,
+        )
+        results[n_cluster_cut] = final_labels
+
+    results[initial_cluster_num] = kmeans_model.labels_
+    print("end hierarchical clustering")
+
+    return results
+1f:T1bf8,import json
+from concurrent.futures import ThreadPoolExecutor
+from functools import partial
+from typing import TypedDict
+
+import pandas as pd
+from pydantic import BaseModel, Field
+
+from services.llm import request_to_chat_ai
+
+
+class LabellingResult(TypedDict):
+    """各クラスタのラベリング結果を表す型"""
+
+    cluster_id: str  # クラスタのID
+    label: str  # クラスタのラベル名
+    description: str  # クラスタの説明文
+
+
+def hierarchical_initial_labelling(config: dict) -> None:
+    """階層的クラスタリングの初期ラベリングを実行する
+
+    Args:
+        config: 設定情報を含む辞書
+            - output_dir: 出力ディレクトリ名
+            - hierarchical_initial_labelling: 初期ラベリングの設定
+                - sampling_num: サンプリング数
+                - prompt: LLMへのプロンプト
+                - model: 使用するLLMモデル名
+                - workers: 並列処理のワーカー数
+            - provider: LLMプロバイダー
+    """
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/hierarchical_initial_labels.csv"
+    clusters_argument_df = pd.read_csv(f"outputs/{dataset}/hierarchical_clusters.csv")
+
+    cluster_id_columns = [col for col in clusters_argument_df.columns if col.startswith("cluster-level-")]
+    initial_cluster_id_column = cluster_id_columns[-1]
+    sampling_num = config["hierarchical_initial_labelling"]["sampling_num"]
+    initial_labelling_prompt = config["hierarchical_initial_labelling"]["prompt"]
+    model = config["hierarchical_initial_labelling"]["model"]
+    workers = config["hierarchical_initial_labelling"]["workers"]
+
+    # トークン使用量を追跡するための変数を初期化
+    config["total_token_usage"] = config.get("total_token_usage", 0)
+
+    initial_label_df = initial_labelling(
+        initial_labelling_prompt,
+        clusters_argument_df,
+        sampling_num,
+        model,
+        workers,
+        config["provider"],
+        config.get("local_llm_address"),
+        config,  # configを渡して、トークン使用量を累積できるようにする
+    )
+    print("start initial labelling")
+    initial_clusters_argument_df = clusters_argument_df.merge(
+        initial_label_df,
+        left_on=initial_cluster_id_column,
+        right_on="cluster_id",
+        how="left",
+    ).rename(
+        columns={
+            "label": f"{initial_cluster_id_column.replace('-id', '')}-label",
+            "description": f"{initial_cluster_id_column.replace('-id', '')}-description",
+        }
+    )
+    print("end initial labelling")
+    initial_clusters_argument_df.to_csv(path, index=False)
+
+
+def initial_labelling(
+    prompt: str,
+    clusters_df: pd.DataFrame,
+    sampling_num: int,
+    model: str,
+    workers: int,
+    provider: str = "openai",
+    local_llm_address: str | None = None,
+    config: dict | None = None,  # configを追加
+) -> pd.DataFrame:
+    """各クラスタに対して初期ラベリングを実行する
+
+    Args:
+        prompt: LLMへのプロンプト
+        clusters_df: クラスタリング結果のDataFrame
+        sampling_num: 各クラスタからサンプリングする意見の数
+        model: 使用するLLMモデル名
+        workers: 並列処理のワーカー数
+        provider: LLMプロバイダー
+        local_llm_address: ローカルLLMのアドレス
+        config: 設定情報を含む辞書（トークン使用量の累積に使用）
+
+    Returns:
+        各クラスタのラベリング結果を含むDataFrame
+    """
+    cluster_columns = [col for col in clusters_df.columns if col.startswith("cluster-level-")]
+    initial_cluster_column = cluster_columns[-1]
+    cluster_ids = clusters_df[initial_cluster_column].unique()
+    process_func = partial(
+        process_initial_labelling,
+        df=clusters_df,
+        prompt=prompt,
+        sampling_num=sampling_num,
+        target_column=initial_cluster_column,
+        model=model,
+        provider=provider,
+        local_llm_address=local_llm_address,
+        config=config,  # configを渡す
+    )
+    with ThreadPoolExecutor(max_workers=workers) as executor:
+        results = list(executor.map(process_func, cluster_ids))
+    return pd.DataFrame(results)
+
+
+class LabellingFromat(BaseModel):
+    """ラベリング結果のフォーマットを定義する"""
+
+    label: str = Field(..., description="クラスタのラベル名")
+    description: str = Field(..., description="クラスタの説明文")
+
+
+def process_initial_labelling(
+    cluster_id: str,
+    df: pd.DataFrame,
+    prompt: str,
+    sampling_num: int,
+    target_column: str,
+    model: str,
+    provider: str = "openai",
+    local_llm_address: str | None = None,
+    config: dict | None = None,  # configを追加
+) -> LabellingResult:
+    """個別のクラスタに対してラベリングを実行する
+
+    Args:
+        cluster_id: 処理対象のクラスタID
+        df: クラスタリング結果のDataFrame
+        prompt: LLMへのプロンプト
+        sampling_num: サンプリングする意見の数
+        target_column: クラスタIDが格納されている列名
+        model: 使用するLLMモデル名
+        provider: LLMプロバイダー
+        local_llm_address: ローカルLLMのアドレス
+        config: 設定情報を含む辞書（トークン使用量の累積に使用）
+
+    Returns:
+        クラスタのラベリング結果
+    """
+    cluster_data = df[df[target_column] == cluster_id]
+    sampling_num = min(sampling_num, len(cluster_data))
+    cluster = cluster_data.sample(sampling_num)
+    input = "\n".join(cluster["argument"].values)
+    messages = [
+        {"role": "system", "content": prompt},
+        {"role": "user", "content": input},
+    ]
+    try:
+        response_text, token_input, token_output, token_total = request_to_chat_ai(
+            messages=messages,
+            model=model,
+            provider=provider,
+            json_schema=LabellingFromat,
+            local_llm_address=local_llm_address,
+        )
+
+        # トークン使用量を累積（configが渡されている場合）
+        if config is not None:
+            config["total_token_usage"] = config.get("total_token_usage", 0) + token_total
+            config["token_usage_input"] = config.get("token_usage_input", 0) + token_input
+            config["token_usage_output"] = config.get("token_usage_output", 0) + token_output
+
+        response_json = json.loads(response_text) if isinstance(response_text, str) else response_text
+        return LabellingResult(
+            cluster_id=cluster_id,
+            label=response_json.get("label", "エラーでラベル名が取得できませんでした"),
+            description=response_json.get("description", "エラーで解説が取得できませんでした"),
+        )
+    except Exception as e:
+        print(e)
+        return LabellingResult(
+            cluster_id=cluster_id,
+            label="エラーでラベル名が取得できませんでした",
+            description="エラーで解説が取得できませんでした",
+        )
+20:T333d,import json
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
+from functools import partial
+
+import numpy as np
+import pandas as pd
+from pydantic import BaseModel, Field
+from tqdm import tqdm
+
+from services.llm import request_to_chat_ai
+
+
+@dataclass
+class ClusterColumns:
+    """同一階層のクラスター関連のカラム名を管理するクラス"""
+
+    id: str
+    label: str
+    description: str
+
+    @classmethod
+    def from_id_column(cls, id_column: str) -> "ClusterColumns":
+        """ID列名から関連するカラム名を生成"""
+        return cls(
+            id=id_column,
+            label=id_column.replace("-id", "-label"),
+            description=id_column.replace("-id", "-description"),
+        )
+
+
+@dataclass
+class ClusterValues:
+    """対象クラスタのlabel/descriptionを管理するクラス"""
+
+    label: str
+    description: str
+
+    def to_prompt_text(self) -> str:
+        return f"- {self.label}: {self.description}"
+
+
+def hierarchical_merge_labelling(config: dict) -> None:
+    """階層的クラスタリングの結果に対してマージラベリングを実行する
+
+    Args:
+        config: 設定情報を含む辞書
+            - output_dir: 出力ディレクトリ名
+            - hierarchical_merge_labelling: マージラベリングの設定
+                - sampling_num: サンプリング数
+                - prompt: LLMへのプロンプト
+                - model: 使用するLLMモデル名
+                - workers: 並列処理のワーカー数
+            - provider: LLMプロバイダー
+    """
+    dataset = config["output_dir"]
+    merge_path = f"outputs/{dataset}/hierarchical_merge_labels.csv"
+    clusters_df = pd.read_csv(f"outputs/{dataset}/hierarchical_initial_labels.csv")
+
+    cluster_id_columns: list[str] = _filter_id_columns(clusters_df.columns)
+    # ボトムクラスタのラベル・説明とクラスタid付きの各argumentを入力し、各階層のクラスタラベル・説明を生成し、argumentに付けたdfを作成
+    merge_result_df = merge_labelling(
+        clusters_df=clusters_df,
+        cluster_id_columns=sorted(cluster_id_columns, reverse=True),
+        config=config,
+    )
+    # 上記のdfから各クラスタのlevel, id, label, description, valueを取得してdfを作成
+    melted_df = melt_cluster_data(merge_result_df)
+    # 上記のdfに親子関係を追加
+    parent_child_df = _build_parent_child_mapping(merge_result_df, cluster_id_columns)
+    melted_df = melted_df.merge(parent_child_df, on=["level", "id"], how="left")
+    density_df = calculate_cluster_density(melted_df, config)
+    density_df.to_csv(merge_path, index=False)
+
+
+def _build_parent_child_mapping(df: pd.DataFrame, cluster_id_columns: list[str]):
+    """クラスタ間の親子関係をマッピングする
+
+    Args:
+        df: クラスタリング結果のDataFrame
+        cluster_id_columns: クラスタIDのカラム名のリスト
+
+    Returns:
+        親子関係のマッピング情報を含むDataFrame
+    """
+    results = []
+    top_cluster_column = cluster_id_columns[0]
+    top_cluster_values = df[top_cluster_column].unique()
+    for c in top_cluster_values:
+        results.append(
+            {
+                "level": 1,
+                "id": c,
+                "parent": "0",  # aggregationで追加する全体クラスタのid
+            }
+        )
+
+    for idx in range(len(cluster_id_columns) - 1):
+        current_column = cluster_id_columns[idx]
+        children_column = cluster_id_columns[idx + 1]
+        current_level = current_column.replace("-id", "").replace("cluster-level-", "")
+        # 現在のレベルのクラスタid
+        current_cluster_values = df[current_column].unique()
+        for current_id in current_cluster_values:
+            children_ids = df.loc[df[current_column] == current_id, children_column].unique()
+            for child_id in children_ids:
+                results.append(
+                    {
+                        "level": int(current_level) + 1,
+                        "id": child_id,
+                        "parent": current_id,
+                    }
+                )
+    return pd.DataFrame(results)
+
+
+def _filter_id_columns(columns: list[str]) -> list[str]:
+    """クラスタIDのカラム名をフィルタリングする
+
+    Args:
+        columns: 全カラム名のリスト
+
+    Returns:
+        クラスタIDのカラム名のリスト
+    """
+    return [col for col in columns if col.startswith("cluster-level-") and col.endswith("-id")]
+
+
+def melt_cluster_data(df: pd.DataFrame) -> pd.DataFrame:
+    """クラスタデータを行形式に変換する
+
+    cluster-level-n-(id|label|description) を行形式 (level, id, label, description, value) にまとめる。
+    [cluster-level-n-id, cluster-level-n-label, cluster-level-n-description] を [level, id, label, description, value(件数)] に変換する。
+
+    Args:
+        df: クラスタリング結果のDataFrame
+
+    Returns:
+        行形式に変換されたDataFrame
+    """
+    id_columns: list[str] = _filter_id_columns(df.columns)
+    levels: set[int] = {int(col.replace("cluster-level-", "").replace("-id", "")) for col in id_columns}
+    all_rows: list[dict] = []
+
+    # levelごとに各クラスタの出現件数を集計・縦持ちにする
+    for level in levels:
+        cluster_columns = ClusterColumns.from_id_column(f"cluster-level-{level}-id")
+        # クラスタidごとの件数集計
+        level_count_df = df.groupby(cluster_columns.id).size().reset_index(name="value")
+
+        level_unique_val_df = df[
+            [cluster_columns.id, cluster_columns.label, cluster_columns.description]
+        ].drop_duplicates()
+        level_unique_val_df = level_unique_val_df.merge(level_count_df, on=cluster_columns.id, how="left")
+        level_unique_vals = [
+            {
+                "level": level,
+                "id": row[cluster_columns.id],
+                "label": row[cluster_columns.label],
+                "description": row[cluster_columns.description],
+                "value": row["value"],
+            }
+            for _, row in level_unique_val_df.iterrows()
+        ]
+        all_rows.extend(level_unique_vals)
+    return pd.DataFrame(all_rows)
+
+
+def merge_labelling(clusters_df: pd.DataFrame, cluster_id_columns: list[str], config) -> pd.DataFrame:
+    """階層的なクラスタのマージラベリングを実行する
+
+    Args:
+        clusters_df: クラスタリング結果のDataFrame
+        cluster_id_columns: クラスタIDのカラム名のリスト
+        config: 設定情報を含む辞書
+
+    Returns:
+        マージラベリング結果を含むDataFrame
+    """
+    for idx in tqdm(range(len(cluster_id_columns) - 1)):
+        previous_columns = ClusterColumns.from_id_column(cluster_id_columns[idx])
+        current_columns = ClusterColumns.from_id_column(cluster_id_columns[idx + 1])
+
+        process_fn = partial(
+            process_merge_labelling,
+            result_df=clusters_df,
+            current_columns=current_columns,
+            previous_columns=previous_columns,
+            config=config,
+        )
+
+        current_cluster_ids = sorted(clusters_df[current_columns.id].unique())
+        with ThreadPoolExecutor(max_workers=config["hierarchical_merge_labelling"]["workers"]) as executor:
+            responses = list(
+                tqdm(
+                    executor.map(process_fn, current_cluster_ids),
+                    total=len(current_cluster_ids),
+                )
+            )
+
+        current_result_df = pd.DataFrame(responses)
+        clusters_df = clusters_df.merge(current_result_df, on=[current_columns.id])
+    return clusters_df
+
+
+class LabellingFromat(BaseModel):
+    """ラベリング結果のフォーマットを定義する"""
+
+    label: str = Field(..., description="クラスタのラベル名")
+    description: str = Field(..., description="クラスタの説明文")
+
+
+def process_merge_labelling(
+    target_cluster_id: str,
+    result_df: pd.DataFrame,
+    current_columns: ClusterColumns,
+    previous_columns: ClusterColumns,
+    config,
+):
+    """個別のクラスタに対してマージラベリングを実行する
+
+    Args:
+        target_cluster_id: 処理対象のクラスタID
+        result_df: クラスタリング結果のDataFrame
+        current_columns: 現在のレベルのカラム情報
+        previous_columns: 前のレベルのカラム情報
+        config: 設定情報を含む辞書
+
+    Returns:
+        マージラベリング結果を含む辞書
+    """
+
+    def filter_previous_values(df: pd.DataFrame, previous_columns: ClusterColumns) -> list[ClusterValues]:
+        """前のレベルのクラスタ情報を取得する"""
+        previous_records = df[df[current_columns.id] == target_cluster_id][
+            [previous_columns.label, previous_columns.description]
+        ].drop_duplicates()
+        previous_values = [
+            ClusterValues(
+                label=row[previous_columns.label],
+                description=row[previous_columns.description],
+            )
+            for _, row in previous_records.iterrows()
+        ]
+        return previous_values
+
+    previous_values = filter_previous_values(result_df, previous_columns)
+    if len(previous_values) == 1:
+        return {
+            current_columns.id: target_cluster_id,
+            current_columns.label: previous_values[0].label,
+            current_columns.description: previous_values[0].description,
+        }
+    elif len(previous_values) == 0:
+        raise ValueError(f"クラスタ {target_cluster_id} には前のレベルのクラスタが存在しません。")
+
+    current_cluster_data = result_df[result_df[current_columns.id] == target_cluster_id]
+    sampling_num = min(
+        config["hierarchical_merge_labelling"]["sampling_num"],
+        len(current_cluster_data),
+    )
+    sampled_data = current_cluster_data.sample(sampling_num)
+    sampled_argument_text = "\n".join(sampled_data["argument"].values)
+    cluster_text = "\n".join([value.to_prompt_text() for value in previous_values])
+    messages = [
+        {"role": "system", "content": config["hierarchical_merge_labelling"]["prompt"]},
+        {
+            "role": "user",
+            "content": "クラスタラベル\n" + cluster_text + "\n" + "クラスタの意見\n" + sampled_argument_text,
+        },
+    ]
+    try:
+        response_text, token_input, token_output, token_total = request_to_chat_ai(
+            messages=messages,
+            model=config["hierarchical_merge_labelling"]["model"],
+            json_schema=LabellingFromat,
+            provider=config["provider"],
+            local_llm_address=config.get("local_llm_address"),
+        )
+
+        config["total_token_usage"] = config.get("total_token_usage", 0) + token_total
+        config["token_usage_input"] = config.get("token_usage_input", 0) + token_input
+        config["token_usage_output"] = config.get("token_usage_output", 0) + token_output
+        print(f"Merge labelling: input={token_input}, output={token_output}, total={token_total} tokens")
+
+        response_json = json.loads(response_text) if isinstance(response_text, str) else response_text
+        return {
+            current_columns.id: target_cluster_id,
+            current_columns.label: response_json.get("label", "エラーでラベル名が取得できませんでした"),
+            current_columns.description: response_json.get("description", "エラーで解説が取得できませんでした"),
+        }
+    except Exception as e:
+        print(f"エラーが発生しました: {e}")
+        return {
+            current_columns.id: target_cluster_id,
+            current_columns.label: "エラーでラベル名が取得できませんでした",
+            current_columns.description: "エラーで解説が取得できませんでした",
+        }
+
+
+def calculate_cluster_density(melted_df: pd.DataFrame, config: dict):
+    """クラスタ内の密度計算"""
+    hierarchical_cluster_df = pd.read_csv(f"outputs/{config['output_dir']}/hierarchical_clusters.csv")
+
+    densities = []
+    for level, c_id in zip(melted_df["level"], melted_df["id"], strict=False):
+        cluster_embeds = hierarchical_cluster_df[hierarchical_cluster_df[f"cluster-level-{level}-id"] == c_id][
+            ["x", "y"]
+        ].values
+        density = calculate_density(cluster_embeds)
+        densities.append(density)
+
+    # 密度のランクを計算
+    melted_df["density"] = densities
+    melted_df["density_rank"] = melted_df.groupby("level")["density"].rank(ascending=False, method="first")
+    melted_df["density_rank_percentile"] = melted_df.groupby("level")["density_rank"].transform(lambda x: x / len(x))
+    return melted_df
+
+
+def calculate_density(embeds: np.ndarray):
+    """平均距離に基づいて密度を計算"""
+    center = np.mean(embeds, axis=0)
+    distances = np.linalg.norm(embeds - center, axis=1)
+    avg_distance = np.mean(distances)
+    density = 1 / (avg_distance + 1e-10)
+    return density
+21:Ta48,"""Create summaries for the clusters."""
+
+import json
+import re
+
+import pandas as pd
+from pydantic import BaseModel, Field
+
+from services.llm import request_to_chat_ai
+
+
+class OverviewResponse(BaseModel):
+    summary: str = Field(..., description="クラスターの全体的な要約")
+
+
+def hierarchical_overview(config):
+    dataset = config["output_dir"]
+    path = f"outputs/{dataset}/hierarchical_overview.txt"
+
+    hierarchical_label_df = pd.read_csv(f"outputs/{dataset}/hierarchical_merge_labels.csv")
+
+    prompt = config["hierarchical_overview"]["prompt"]
+    model = config["hierarchical_overview"]["model"]
+
+    # TODO: level1で固定にしているが、設定で変えられるようにする
+    target_level = 1
+    target_records = hierarchical_label_df[hierarchical_label_df["level"] == target_level]
+    ids = target_records["id"].to_list()
+    labels = target_records["label"].to_list()
+    descriptions = target_records["description"].to_list()
+    target_records.set_index("id", inplace=True)
+
+    input_text = ""
+    for i, _ in enumerate(ids):
+        input_text += f"# Cluster {i}/{len(ids)}: {labels[i]}\n\n"
+        input_text += descriptions[i] + "\n\n"
+
+    messages = [{"role": "system", "content": prompt}, {"role": "user", "content": input_text}]
+    response_text, token_input, token_output, token_total = request_to_chat_ai(
+        messages=messages,
+        model=model,
+        provider=config["provider"],
+        local_llm_address=config.get("local_llm_address"),
+        json_schema=OverviewResponse,
+    )
+
+    # トークン使用量を累積
+    config["total_token_usage"] = config.get("total_token_usage", 0) + token_total
+    config["token_usage_input"] = config.get("token_usage_input", 0) + token_input
+    config["token_usage_output"] = config.get("token_usage_output", 0) + token_output
+    print(f"Hierarchical overview: input={token_input}, output={token_output}, total={token_total} tokens")
+
+    try:
+        # structured outputとしてパースできるなら処理する
+        if isinstance(response_text, dict):
+            parsed_response = response_text
+        else:
+            parsed_response = json.loads(response_text)
+
+        with open(path, "w") as file:
+            file.write(parsed_response["summary"])
+
+    except Exception:
+        # thinkタグが出力されるReasoningモデル用に、thinkタグを除去する
+        thinking_removed = re.sub(
+            r"<think\b[^>]*>.*?</think>",
+            "",
+            response_text,
+            flags=re.DOTALL,
+        )
+
+        with open(path, "w") as file:
+            file.write(thinking_removed)
+8:[["$","div",null,{"className":"container","children":[["$","$L11",null,{}],["$","$L12",null,{"mx":"auto","maxW":"750px","mb":8,"children":[["$","$L13",null,{"textAlign":"left","fontSize":"xl","mb":5,"children":"レポート"}],["$","$L13",null,{"as":"h2","size":"4xl","mb":2,"className":"headingColor","children":"八代市政に求めるもの"}],["$","$L14",null,{"fontWeight":"bold","fontSize":"xl","mb":2,"children":[["$","$L15",null,{"mr":1,"children":["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-messages-square","children":[["$","path","p1xzt8",{"d":"M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"}],["$","path","1cx29u",{"d":"M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"}],"$undefined"]}]}],"287","件"]}],["$","p",null,{"children":"八代市の地域活性化には、文化・交通・市政の活用が重要で、住みやすい環境の整備や市民参加の促進が求められています。また、地域経済の持続的成長にはスタートアップ誘致や新産業創出が不可欠で、教育と子育て支援を通じた活気ある地域づくりも強調されています。市民参加と透明性のある政策運営が求められ、日奈久温泉を核とした観光振興や市民生活の質向上も重要な課題です。これらの取り組みを通じて、八代市の魅力を高め、若者の定住を促進することが期待されています。"}]]}],["$","$L16",null,{"result":{"arguments":[{"arg_id":"Aid-1_0","argument":"熊本県南部地域の中心地として葦北郡、水俣市、人吉市、球磨郡、八代郡の発展に影響を与えるべきである。","x":8.175166,"y":12.669449,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-1_1","argument":"熊本県南部地域の中心地は模範となり、リーダーシップを発揮すべきである。","x":7.5899963,"y":12.431483,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-2_0","argument":"八代市役所の職員の働き方を改善すべきである。","x":7.218872,"y":13.745719,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-2_1","argument":"職員の働き方を改善することで、やる気が出るのではないか。","x":6.694355,"y":13.713606,"p":0,"cluster_ids":["0","1_5","2_0"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-3_0","argument":"八代には温泉や球磨川といった豊かな自然があるが、活気がなく行きたいところがない。","x":9.379741,"y":12.496452,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-3_1","argument":"八代の素材を活かしきれていないため、もっと魅力的な街になってほしい。","x":9.222775,"y":12.944097,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-4_0","argument":"企業誘致は街の再生に寄与するべきである。","x":5.7304487,"y":11.421529,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-5_0","argument":"中学生からキャリア教育を行うべきである。","x":7.6379256,"y":9.349411,"p":0,"cluster_ids":["0","1_3","2_8"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-6_0","argument":"旧体制を打破し、市政を一新してほしい。","x":4.203974,"y":13.774454,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-7_0","argument":"若者が働ける街づくりを進めるべきである。","x":7.0440407,"y":10.744057,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-8_0","argument":"活性化が必要である。","x":5.426732,"y":11.730488,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-9_0","argument":"既存の利権的な政治を変えるべき","x":4.475108,"y":13.305356,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-9_1","argument":"より若者や外部の企業が参画できるような土台づくりを期待している","x":6.1049423,"y":11.02406,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-10_0","argument":"地域経済の活性化が必要である。","x":5.6965313,"y":11.909139,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-10_1","argument":"藺草や地域農産物の販売促進を行うべきである。","x":6.1283793,"y":11.893543,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-11_0","argument":"長期的なビジョンに基づくまちづくりのゾーニングが重要である","x":5.310344,"y":12.461693,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-11_1","argument":"県内外に向けた取り組みの発信力を強化すべきである","x":6.328743,"y":10.823846,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-12_0","argument":"民意を把握し、施策に反映することが重要である。","x":4.7303553,"y":13.135304,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-13_0","argument":"特定の企業・業種と癒着のない市長が必要である","x":4.674965,"y":13.681813,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-13_1","argument":"天草への橋、工業団地、商業施設の誘致を促進すべきである","x":6.1594243,"y":11.3883915,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-14_0","argument":"大阪から応援している。","x":6.268214,"y":10.330625,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-15_0","argument":"タクシー問題を解決する必要がある","x":6.4865336,"y":14.417779,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-15_1","argument":"農業地域の活性化を図るべき","x":6.3744726,"y":11.963357,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-15_2","argument":"外国人向けの観光化を進めるべき","x":8.876897,"y":11.624416,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-16_0","argument":"未来の八代を考えた行政運営が必要である。","x":8.581237,"y":13.905384,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-17_0","argument":"活気のある町を育て、若い世代が移住したくなるような魅力ある市にしてほしい","x":7.5752335,"y":11.245092,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-17_1","argument":"市長や議員と意見交換できる会を設けるべき","x":5.245455,"y":14.313635,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_0","argument":"芸術・文化を大事にする市政が必要であり、定住人口を増やすためには文化のある街にすることが重要である。","x":6.9066234,"y":11.78182,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_1","argument":"八代市はスポーツに重きを置きすぎており、芸術や文化とのバランスが悪い。","x":8.905407,"y":12.673285,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_2","argument":"下手なハコモノやイベントの評価方法は行き詰っている。","x":5.5980225,"y":13.455495,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_3","argument":"市民が「八代は住みやすい」と感じるような環境を整えるべきである。","x":8.235147,"y":13.375289,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_4","argument":"市政は身の丈にあった計画を立てるべきであり、アリーナ建設の推進は時代錯誤である。","x":5.365963,"y":13.640737,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_5","argument":"既存の施設を上手に改修し、長く使うことが重要である。","x":8.317578,"y":10.946826,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_6","argument":"市民のアイデアや意見を積極的に取り入れる市政が必要である。","x":5.2326865,"y":13.619961,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_7","argument":"ノウハウのある職員の登用が重要であり、専門的な人材が必要である。","x":6.291567,"y":13.619963,"p":0,"cluster_ids":["0","1_5","2_0"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_8","argument":"市民の意見が議会に反映されず、情報が操作されている状況を改善すべきである。","x":4.834762,"y":14.105267,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-18_9","argument":"八代の魅力を失わないように、市民の意見を尊重した市政をお願いしたい。","x":8.619351,"y":13.97391,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-19_0","argument":"安定と暮らしやすさが重要である","x":7.2728176,"y":11.440399,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-19_1","argument":"人口増加に対する対策が必要である","x":4.87243,"y":11.096261,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-20_0","argument":"魅力ある地域にして、若い人が集まる市にしたい","x":7.5300264,"y":10.93029,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-20_1","argument":"人口減少を食い止めるべき","x":4.768586,"y":11.173438,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-20_2","argument":"大学が必要だと思う","x":7.6087437,"y":9.259063,"p":0,"cluster_ids":["0","1_3","2_8"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-20_3","argument":"より良い企業が増えて欲しい、企業誘致が必要","x":5.8592463,"y":11.227067,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-20_4","argument":"魅力ある教育機関があってほしい","x":7.638442,"y":9.526464,"p":0,"cluster_ids":["0","1_3","2_8"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-21_0","argument":"市民税を安くして欲しい","x":5.746859,"y":14.398286,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-22_0","argument":"熊本県には大人も楽しめる場所やイベントがもっと必要である。","x":7.8927555,"y":12.0296135,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-22_1","argument":"熊本市と比べて熊本県第2の都市は魅力が乏しい。","x":8.168048,"y":12.40072,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-22_2","argument":"市議会議員は市民のために行動すべきであり、選挙前だけの媚びを売る姿勢は改善が必要である。","x":5.2352247,"y":14.570175,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-22_3","argument":"市議が運転中にスマホを使用するのは問題である。","x":5.4510603,"y":14.58434,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-23_0","argument":"子育て世代向けの室内施設を設立すべき","x":7.159598,"y":10.13084,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-23_1","argument":"世界レベルのスポーツ選手を誘致すべき","x":6.199966,"y":10.9869,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-23_2","argument":"八代市の学力レベルを向上させるべき","x":8.738976,"y":13.5942,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-23_3","argument":"アーケードの過疎化と老朽化に対処すべき","x":7.026799,"y":12.986708,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-23_4","argument":"大型客船や海外観光客向けの施設だけでなく、地元市民が利用できる施設を設置すべき","x":8.813643,"y":11.554848,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-24_0","argument":"体育館に冷房を入れるべきです。","x":8.325992,"y":10.560666,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-25_0","argument":"子供が楽しく遊べる屋内外の場所が減っているので、そのような場所が欲しい。","x":7.5212774,"y":10.369047,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"10代以下","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-25_1","argument":"ずっと暮らしたいと思える市にしてほしい。","x":7.2269588,"y":11.236918,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"10代以下","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-26_0","argument":"市民の声が届くまち作りを進めるべきである。","x":5.347782,"y":13.987555,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-27_0","argument":"他市には無い取り組みが重要である。","x":5.2908907,"y":13.083819,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-28_0","argument":"不信任決議を応酬するような恥ずかしい議会ではあってはならない","x":4.8834276,"y":14.632487,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-28_1","argument":"八代市には観光客を案内する場所が不足しているため、魅力的な観光地を整備してほしい","x":9.070516,"y":12.300452,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-29_0","argument":"市の職員がイキイキと自信と誇りを持って働ける環境を整えるべきである。","x":6.626633,"y":13.416395,"p":0,"cluster_ids":["0","1_5","2_0"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-30_0","argument":"八代は自然や文化、交通インフラなど魅力的な要素が多いと感じる","x":9.229864,"y":12.867374,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-30_1","argument":"八代の魅力が市外に十分伝わっていないのはもったいない","x":9.310476,"y":12.788222,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-30_2","argument":"デジタルを活用した魅力発信や市外からの視点を取り入れたプロモーションに力を入れて欲しい","x":6.3670187,"y":11.066122,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-31_0","argument":"市政は良い事悪い事を包み隠さず公開すべきである。","x":4.21509,"y":13.781878,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-32_0","argument":"市政の透明性が重要である。","x":4.1220202,"y":13.536129,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-33_0","argument":"八代が良くなれば県南全域が良くなると思う","x":8.432306,"y":13.484108,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"80代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-33_1","argument":"熊本の森林保持と自然を守って欲しい","x":7.781248,"y":12.178409,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"80代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-33_2","argument":"人吉温泉、湯の児温泉、日奈久温泉を結ぶ政策が欲しい","x":9.512474,"y":11.439188,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"80代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-34_0","argument":"八代市には人に紹介できるいい所がないので、活気のある魅力的な市にしてほしい。","x":9.002234,"y":12.991111,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-34_1","argument":"アーケードの活性化と市役所職員の質の向上を求める。","x":6.9508853,"y":13.2624235,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-35_0","argument":"八代市は全国平均に比べて住民税が高すぎると思う","x":8.367404,"y":13.52853,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-35_1","argument":"全国平均ぐらいになれば助かる","x":7.701521,"y":13.413635,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-36_0","argument":"市民の声に耳を傾けることのできる市長、市議、市職員の姿勢が重要である。","x":5.310103,"y":14.054122,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-37_0","argument":"政策の透明化が必要である","x":4.2136188,"y":13.125795,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-37_1","argument":"市会議員の質の向上が求められる","x":5.3396893,"y":14.67139,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-38_0","argument":"働く世代の健康維持活動に協力してほしい。","x":6.5467544,"y":10.2158165,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-38_1","argument":"市が中心となって20代～50代が気軽に参加できる運動プログラムを作るべき。","x":7.697142,"y":10.519654,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-38_2","argument":"市内のジムはフィジカルに偏っており、スポーツプログラムが少ないため、改善が必要。","x":7.89326,"y":10.507539,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-38_3","argument":"特に子育て世代にとってジム会員になるのは敷居が高いので、手頃な価格のプログラムが求められる。","x":7.6319757,"y":10.215015,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-38_4","argument":"フィットネスの運動効果が医療現場でも認知されているため、健康都市宣言に基づく取り組みを強化すべき。","x":7.8818364,"y":10.589092,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-39_0","argument":"市長が一部の市議会議員に担ぎ上げられ、市政が好きなように行われていることに問題がある。","x":5.4878507,"y":14.669646,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-39_1","argument":"市長の後援母体である建築土建業界との繋がりが強く、不必要な公共工事が行われているため、税金の無駄遣いが懸念される。","x":5.7928877,"y":14.210861,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-39_2","argument":"役所内で部課長クラスの意向が強く反映され、職員の意見が活かされないため、職員に諦めムードが見られる。","x":6.5757465,"y":13.664326,"p":0,"cluster_ids":["0","1_5","2_0"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-39_3","argument":"工業団地造成の話が遅すぎる。50年間市が停滞しており、八代の利点が活かされていない。","x":8.6688385,"y":13.110382,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-39_4","argument":"人口減少や財務的な厳しさにもかかわらず、具体的な施策が打たれていない。","x":4.689912,"y":11.243833,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-39_5","argument":"都市の評価を示す公示地価価格が低下し、魅力がない市になっている。","x":8.946537,"y":12.623468,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-39_6","argument":"一部の団体や業界のための市政から脱却する必要がある。","x":4.5519986,"y":13.738623,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-40_0","argument":"八代市全体が静まり返っており、地域の活性化が必要である。","x":8.458965,"y":12.994335,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-40_1","argument":"定年後に八代へ戻ることを考えているが、将来が不安であり、若い世代が都市部へ離れてしまうことを懸念している。","x":9.039267,"y":13.796777,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-40_2","argument":"八代市に新しい風を吹かせるために、小野さんには頑張ってほしい。","x":8.719002,"y":13.653745,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-41_0","argument":"小中学生に配布されているパソコンが重く、動作も遅くて使いづらい","x":7.349089,"y":9.667633,"p":0,"cluster_ids":["0","1_3","2_13"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-41_1","argument":"教育にもっとお金をかけて、子どもたちが快適に学べる環境を整えるべき","x":7.2131867,"y":9.5773945,"p":0,"cluster_ids":["0","1_3","2_13"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-42_0","argument":"経済の活性化を推進すべき","x":5.6829853,"y":11.6923895,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-42_1","argument":"企業及び商業施設の誘致を進めるべき","x":5.9525175,"y":11.158862,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-42_2","argument":"賃金アップを図るべき","x":6.089601,"y":14.367223,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-43_0","argument":"八代市を牛耳っている市会議員や言いなりの市長を一掃し、市民のための八代市にしてほしい。","x":8.258153,"y":14.168791,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-43_1","argument":"市会議員や市長の報酬を削ってでも財政を豊かにしたい。","x":5.5586348,"y":14.485073,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-43_2","argument":"業者との癒着を排除し、無駄を省いて物価高を乗り切れる八代市にしてほしい。","x":8.6895485,"y":13.392093,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-44_0","argument":"八代市には土日祝に子どもが遊べる室内施設を作るべきである。","x":8.401612,"y":11.052965,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-44_1","argument":"産後のケアを充実させ、孤独感や精神的な辛さを軽減する支援が必要である。","x":6.6146674,"y":9.811723,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-44_2","argument":"日奈久温泉を観光地として盛り上げるための取り組みが求められる。","x":9.347028,"y":11.60582,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-44_3","argument":"地域の閉塞感や若者の流出による人手不足の問題に対処する必要がある。","x":5.2746735,"y":11.032679,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-44_4","argument":"小野さんには八代市を良くするために市長としての活躍を期待している。","x":8.300748,"y":13.763983,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-46_0","argument":"税金の無駄遣いを考慮し、使い方を見直すべき","x":5.993292,"y":14.408507,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-46_1","argument":"立派な庁舎の必要性について疑問を持っている","x":6.2733626,"y":13.626589,"p":0,"cluster_ids":["0","1_5","2_0"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-46_2","argument":"庁舎に見合った職員の育成や市民に寄り添った取組を進めるべき","x":6.472423,"y":13.512808,"p":0,"cluster_ids":["0","1_5","2_0"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-47_0","argument":"日本の地方都市は課題解決の端緒になる自治体になってほしい","x":5.770973,"y":13.017247,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-47_1","argument":"特に農業分野でのモデルケースや町づくりの事案を多く生み出してほしい","x":6.5699263,"y":12.269204,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-47_2","argument":"活気のある地方都市の実現をお願いしたい","x":7.6250205,"y":11.425233,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-48_0","argument":"熊本第2の町として勢いを取り戻して欲しい","x":8.019939,"y":12.336785,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-49_0","argument":"九州の安定が重要である。","x":7.6654987,"y":11.959674,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-50_0","argument":"八代市は農林漁業と商工観光業等の地域資源を充分に活かしていないため、潜在能力をもっと活かすべきである。","x":8.699505,"y":12.711157,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-50_1","argument":"八代市全ての分野で八代ブランドを確立し、元気な八代市を実現すべきである。","x":8.903912,"y":13.4548235,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-50_2","argument":"八代市の発展は県南の中心地として周辺地域にも波及するため、非常に重要である。","x":8.381992,"y":13.090941,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-51_0","argument":"国や県との連携が重要である","x":6.129243,"y":13.088812,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-51_1","argument":"熊本県第2の都市としての発展が求められる","x":7.8860455,"y":12.347247,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-51_2","argument":"港・新幹線・高速道路を活用した発展が必要である","x":7.042914,"y":14.340318,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-52_0","argument":"透明性を確保すべき","x":4.094867,"y":12.902767,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-52_1","argument":"議員のレベルアップが必要である","x":5.0080805,"y":14.605677,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-52_2","argument":"企業だけでなく、稼ぐ人材の導入が重要である","x":5.7632384,"y":11.242133,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_0","argument":"市と市民が近い政治を実現するために、小さな声もあげることができる仕組みが必要である。","x":5.362004,"y":14.014018,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_1","argument":"市が進めている事業についてオープンな情報開示が求められる。","x":4.318324,"y":13.945645,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_2","argument":"年齢に関係なく市政に関心を持てるよう、多様な手段で情報を提供する政治が必要である。","x":4.4822936,"y":13.979048,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_3","argument":"他の市や町の模倣ではなく、独自の政策を進めるべきである。","x":5.382251,"y":13.0508175,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_4","argument":"市の発展に目を向けるだけでなく、自然や地域の資源を守り活かすことにも注力すべきである。","x":5.7336736,"y":12.813402,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_5","argument":"中山間地域の小さな声を聞く政治が求められる。","x":5.5094357,"y":13.899649,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_6","argument":"中山間地域の小学校や保育園の統廃合を懸念し、地域の特性を活かした教育機関の活用を考えるべきである。","x":7.883172,"y":9.86503,"p":0,"cluster_ids":["0","1_3","2_8"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-53_7","argument":"交通手段の重要性を認識し、スクールバスの運行を地域の乗合バスとしても活用することを検討すべきである。","x":6.847362,"y":14.4565525,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-54_0","argument":"みんなが元気になる街にしてほしい","x":7.6586165,"y":11.087081,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-55_0","argument":"八代市の市政は透明性を持ち、市民の意見を聞いて市民と協働する企画を行うべきである。","x":7.9738293,"y":14.176206,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-55_1","argument":"教育や環境を八代市の市政項目として優先し、次の世代を考えた政策を推進すべきである。","x":8.208442,"y":13.707252,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-56_0","argument":"新たな時代の教育の展開が必要である。","x":7.5915546,"y":9.45532,"p":0,"cluster_ids":["0","1_3","2_8"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-57_0","argument":"生涯住みたい市町村を作るべきである。","x":7.1921444,"y":11.511205,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-58_0","argument":"八代の中にある光を見つけ出すことが重要である。","x":9.408262,"y":13.193702,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-59_0","argument":"暮らしやすさは重要な要素である。","x":7.146051,"y":11.34691,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-60_0","argument":"子どもの数が増えることで活気が出ること","x":7.365051,"y":10.264916,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-61_0","argument":"市民のための施策が必要である。","x":4.9722013,"y":13.435582,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-62_0","argument":"生活保護受給者に対してペットの頭数制限を設けるべきである。","x":5.230966,"y":9.892073,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-62_1","argument":"多頭崩壊の現場では、生活困窮者が寂しさや精神的な疾患から適正飼育ができないため、行政が対応できずボランティアに頼る状況がある。","x":5.131105,"y":10.241224,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-63_0","argument":"猫の登録制の条例を設置すべきである。","x":5.1872196,"y":9.716727,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-63_1","argument":"多頭崩壊や無責任な餌やり行為への苦情対応のために、衛生課や県行政保健所、ボランティアが奔走している。","x":5.1553874,"y":10.248949,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-63_2","argument":"ペットの適正飼育を求めるためには、犬と同様に登録制の条例を作る必要がある。","x":5.2134824,"y":9.683658,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-63_3","argument":"崩壊前の指導や飼い主の責任、災害時のペットの支援のための数の把握が必要である。","x":5.1920247,"y":10.108182,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-64_0","argument":"八代市は全ての避難所でペットの同行避難を認めているが、飼い主への啓発には遅れがあるため、支援が必要である。","x":5.2292085,"y":10.162606,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-64_1","argument":"市のペット支援センターを設立し、平時には飼い主の啓発活動を行い、緊急災害時には支援拠点となるべきである。","x":5.2695603,"y":10.120266,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-65_0","argument":"生活保護受給者のマイナンバーと医療受給番号のオンライン対応を迅速に進めるべき","x":5.7474613,"y":9.602488,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-65_1","argument":"マイナンバーによる医療受診状況の確認が安全と安心に繋がると思う","x":5.8933268,"y":9.57535,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-65_2","argument":"障害やひとり親に関する書類の作成提出や請求のやり取りを改善すべき","x":6.461578,"y":9.910136,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-66_0","argument":"迷子犬の登録情報を台帳一元化するべきである。","x":5.313065,"y":9.602306,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-66_1","argument":"個人情報の問題は、登録時に緊急連絡先を共有する記載を追加し、飼い主の了承を得ることで解決できる。","x":5.3019176,"y":9.69303,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-66_2","argument":"番号から連絡先へのタイムロスや煩雑な確認作業を減らす必要がある。","x":5.644751,"y":9.578196,"p":0,"cluster_ids":["0","1_1","2_9"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-67_0","argument":"日奈久温泉に力を入れて、八代は何もないと言わせないようにすべき","x":9.554106,"y":11.592171,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-67_1","argument":"観光客を呼ぶためには、温泉だけでなく周りの魅力も必要である","x":9.270479,"y":11.746115,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-67_2","argument":"活気のある日奈久温泉を取り戻したい","x":9.550613,"y":11.391713,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-68_0","argument":"文化活動や文化交流を通して地域の暮らしの魅力を高めるべき","x":6.804647,"y":11.676315,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-68_1","argument":"八代厚生会館を解体するのではなく、新しい使い方を考えるべき","x":8.552421,"y":10.871665,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-68_2","argument":"遠山昇司さんにアドバイスをもらうのは良いアイデアだと思う","x":6.027517,"y":13.050445,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-69_0","argument":"新八代駅の周辺の土地が活性化されることを望んでいる","x":7.829503,"y":13.066773,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-69_1","argument":"公共交通機関の整備をお願いしたい","x":6.716677,"y":14.344081,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-70_0","argument":"祖母は最期まで自宅で過ごし、家で葬儀をしたいという希望があるが、葬儀は難しいと思っている。","x":6.9388585,"y":10.276129,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-70_1","argument":"祖母が自宅で少しでも長く楽しく生きられる医療体制が必要である。","x":6.715378,"y":9.902244,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-70_2","argument":"福祉施設に通っていても、どこの病院でも受診できるようになれば助かる。","x":6.2302585,"y":9.645862,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-70_3","argument":"住み慣れた場所で過ごすことが重要である。","x":7.223328,"y":11.313882,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-71_0","argument":"経済活性化のためにスタートアップを誘致する仕組みを作るべき","x":5.7136016,"y":11.464323,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-71_1","argument":"地域活性化のために空き家を活用した大規模なスタートアップ向けコミュニティが必要","x":6.676795,"y":12.016101,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-72_0","argument":"産業振興は経済成長に寄与する重要な要素である。","x":5.5909576,"y":11.727198,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-73_0","argument":"スタートアップにとって八代がより魅力的な場所になって欲しい","x":8.604287,"y":12.841641,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-73_1","argument":"熊本駅前のXOSS Point.のような家賃0円で登記可能な施設があれば移住したい","x":7.6547914,"y":12.734288,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-74_0","argument":"公共交通機関や道路舗装の改善が必要な交通政策である。","x":6.649375,"y":14.524093,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"10代以下","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-75_0","argument":"未来志向の改革が必要である。","x":4.674856,"y":12.371557,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-76_0","argument":"教育において総合学習、英語、部活動などの特別活動を充実させるべきである。","x":7.670855,"y":9.32116,"p":0,"cluster_ids":["0","1_3","2_8"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-77_0","argument":"公明正大であるべき","x":4.0447416,"y":13.251343,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-77_1","argument":"透明性が重要である","x":4.1091976,"y":12.924137,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-78_0","argument":"スタートアップなどの新たな産業の創出が重要である","x":5.6042266,"y":11.4185705,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-79_0","argument":"子育てしやすい環境の整備が必要である。","x":6.9989495,"y":10.057119,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-79_1","argument":"新八代駅周辺の活性化が求められている。","x":7.9616218,"y":13.078568,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-80_0","argument":"少子化対策が必要である。","x":4.638669,"y":11.424734,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-81_0","argument":"熊本県南地域の中核都市として、農業や漁業などの一次産業との最適なつながりを作るべきである。","x":7.4422545,"y":12.362249,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-81_1","argument":"都市の発展と地方の持続化はつながりが重要であり、分断してはいけない。","x":5.559951,"y":12.649617,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-82_0","argument":"住みやすい八代、のどかな八代、心地いい田舎、繋がりのある街になれば人口が増えると思う。","x":8.411245,"y":13.2406,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-83_0","argument":"地域経済の活性化には農業が重要である。","x":6.08257,"y":11.992548,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-84_0","argument":"市政の透明化が必要である","x":4.2680526,"y":13.43472,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-84_1","argument":"画期的な地域振興政策を導入すべきである","x":6.5056686,"y":11.749313,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-84_2","argument":"公共交通の整備が重要である","x":6.698938,"y":14.444464,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-85_0","argument":"箱もの主義から脱却すべき","x":4.57597,"y":14.133609,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-85_1","argument":"八代が持つものを再発見する必要がある","x":9.295166,"y":13.281099,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-86_0","argument":"経済の持続的な活性化が必要である。","x":5.4962797,"y":11.79447,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-87_0","argument":"人口減少社会でも持続可能な活性化が必要である。","x":4.795132,"y":11.2503805,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-87_1","argument":"既存のモノの利活用が重要である。","x":5.36449,"y":11.964974,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-87_2","argument":"ゆるキャラのテーマがバラバラで一貫性がない。","x":9.294993,"y":12.778557,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-87_3","argument":"単年度で思いつきで活動しているように感じる。","x":6.777895,"y":10.961145,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-88_0","argument":"農業政策の充実化が必要である。","x":5.9081097,"y":12.00803,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-89_0","argument":"松井さんにでんでん館や八代宮のアーケード活性化をお願いしたい。","x":7.3709445,"y":12.877355,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-90_0","argument":"熊本県に不足している文化・芸術・芸能振興の促進を八代に期待する","x":8.515761,"y":12.419921,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-91_0","argument":"透明化は重要である。","x":4.2075944,"y":12.780522,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-92_0","argument":"みんなが幸せになる明るい街作りが必要である。","x":7.631032,"y":11.518206,"p":0,"cluster_ids":["0","1_3","2_4"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-92_1","argument":"開けた市政が重要である。","x":4.083052,"y":13.736884,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-93_0","argument":"農業、工業の二大柱で、県内平均を超える給与水準での安定した雇用を実現すべき","x":6.1690288,"y":12.106183,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-94_0","argument":"本町アーケードが寂しいので、もう少し目を向けてもらいたい。","x":7.1379404,"y":13.0168705,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"80代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-95_0","argument":"若者が集まるイベントを開催するべきである。","x":7.1814632,"y":10.673658,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-96_0","argument":"若者などの雇用を創出すべき","x":6.5849695,"y":10.786606,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-96_1","argument":"子育て支援を強化すべき","x":6.682414,"y":9.834025,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-96_2","argument":"婚活支援を行うべき","x":6.3589177,"y":10.260318,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-96_3","argument":"市政の情報公開を進め、市民参加の機会を増やすべき","x":4.5052357,"y":14.002468,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-97_0","argument":"八代・天草シーライン構想の予算について、橋の建設を優先するのは現実的ではない。八代港を特定利用港湾として位置づけ、国にシーラインの重要性を訴え、複数年にわたる予算獲得を模索すべき。","x":7.286437,"y":14.071336,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-97_1","argument":"市内人材の流出対策ではなく、外部から人を呼び込む施策として、共用の社宅を整備し、新卒・中途の市外人材の受け入れを容易にするべき。","x":5.356538,"y":11.126796,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-97_2","argument":"本町アーケードの活性化には、店舗の流動性を高めるための引っ越し費用の助成や、引っ越すことがメリットになる仕組みを設ける必要がある。","x":6.994171,"y":13.039755,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-98_0","argument":"農専を作って名実共に農の先進地域となるべきである。","x":6.227548,"y":12.1551,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-99_0","argument":"まともな議会運営が必要である","x":4.736683,"y":14.40344,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-99_1","argument":"商店街の活性化が重要である","x":5.7964716,"y":11.763669,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-100_0","argument":"政策の実行が重要であり、特に新八代駅周辺や天草シーライン構想が実行されるかどうかが気になる。","x":7.358433,"y":13.982393,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-100_1","argument":"中小零細企業を応援したいという意見があり、市民としてどのように頑張るべきか、具体的な取り組みが知りたい。","x":5.5056195,"y":13.381748,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-101_0","argument":"大卒者の職業選択の幅が狭すぎるため、若い世代が活躍できる八代市を作ってほしい。","x":9.097381,"y":13.797254,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-101_1","argument":"八代市に残りたいが、起業しにくく、企業に勤める選択肢が少ない。","x":9.017118,"y":13.680269,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-101_2","argument":"中村市政では八代市としての実績がほとんどなく、県や国の事業を市の功績として掲げている。","x":8.2179365,"y":14.171169,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-101_3","argument":"八代市議会についての憶測が多いが、全てをクリアにして市民に報告すべきである。","x":8.174718,"y":14.312952,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-102_0","argument":"八代の自然豊かな中山間地域の魅力を発信し、移住促進や補助金の交付で人を呼び込むべき","x":7.728635,"y":12.666146,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-102_1","argument":"八代市街地に住む市民にも中山間地域への移住を促すための補助金を交付すべき","x":7.4561853,"y":12.918326,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-102_2","argument":"中山間地域に人が集まるカフェやコミュニティスペースを設けることで魅力を高めるべき","x":6.9945855,"y":11.750328,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-102_3","argument":"中山間地域での事業に興味がある人を募集し、補助金を出すべき","x":6.4501123,"y":12.7581415,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-103_0","argument":"八代市は発展が必要であり、魅力的な都市にしてほしい。","x":8.796654,"y":13.104835,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-103_1","argument":"若者は八代市から出て行き、進学や就職、遊び、買い物などを熊本市内で行っている。","x":9.201535,"y":13.59205,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-103_2","argument":"八代市は何もなく、昔から全く変わらないため、視点が古い。","x":9.0378475,"y":13.2317705,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-103_3","argument":"八代市で生まれ育ったが、引っ越しを考えるほど八代市に魅力を感じていない。","x":9.180256,"y":13.165928,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-104_0","argument":"八代には観光を呼び込む魅力が不足していると感じる。","x":9.305788,"y":12.56209,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-104_1","argument":"くまモンポートやお祭りでんでん館などの施設があるが、どのように活用されているのか分からない。","x":8.661589,"y":11.653447,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-104_2","argument":"八代の広い土地や河川敷を利用して、地元の農業高校と協力し、花の街道を作るなどの観光施策を考えるべき。","x":8.464024,"y":12.350358,"p":0,"cluster_ids":["0","1_5","2_14"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-104_3","argument":"地域の花を楽しめる取り組みを行い、観光客を呼び込むことができるのではないか。","x":9.221308,"y":11.739508,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-104_4","argument":"市民の興味を引くためにボランティアを募るなど、管理に関する取り組みも必要。","x":5.5809774,"y":13.636974,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-105_0","argument":"中山間地域で農業をしているが、猪やシカの被害が大変で対策が必要である。","x":5.968579,"y":12.337632,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-106_0","argument":"根本的な人口減少対策が必要である","x":4.656706,"y":11.28629,"p":0,"cluster_ids":["0","1_1","2_12"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-106_1","argument":"地域独自の特色を生かした地方分権を進める都市政策が求められる","x":5.4973507,"y":13.050404,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-106_2","argument":"教育に独自のカリキュラムを取り入れるべきである","x":7.699534,"y":9.314649,"p":0,"cluster_ids":["0","1_3","2_8"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-107_0","argument":"改革は必要である。","x":4.457134,"y":12.440713,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-108_0","argument":"県南市町村との連携を強化するためには、強いリーダーシップが必要である。","x":6.2985992,"y":13.315732,"p":0,"cluster_ids":["0","1_5","2_0"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-109_0","argument":"観光強化が進められる中で、旧八代市のみが潤い重視され、旧八代郡の地域は疎かにされている。","x":8.8834915,"y":12.554548,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-109_1","argument":"国道R445の陥没や崩れについて、メディアに取り上げられないと市や県は動いてくれない。","x":4.7814584,"y":14.074247,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-110_0","argument":"未来を担う若者が八代に住みたいと思える環境づくりが必要である。","x":9.045921,"y":13.907707,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-110_1","argument":"八代には観光スポットが少ないため、遊びに行くには市外に出る必要がある。","x":9.341219,"y":12.448638,"p":0,"cluster_ids":["0","1_5","2_2"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-110_2","argument":"子どもや若者が遊んだり集まったりできる場所をもっと増やしてほしい。","x":7.4265037,"y":10.458564,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"20代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-111_0","argument":"耕作放棄地を活用して作物を育てることに興味がある","x":6.5862813,"y":12.172331,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-111_1","argument":"八代市で持続的な地産地消を実現するために、空いている土地を利用するシステムを検討すべき","x":6.9765124,"y":12.3917465,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-112_0","argument":"周産期母子医療センターの配置が重要である。","x":6.5129156,"y":9.743973,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-113_0","argument":"財政の健全化を図り、未来に負担を残さないように財政説明会を開催すべきである。","x":5.645049,"y":14.416106,"p":0,"cluster_ids":["0","1_4","2_22"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-113_1","argument":"教育に力を入れ、先生方が余裕を持って子どもたちに向き合える環境を整えるべきである。","x":7.153914,"y":9.4446335,"p":0,"cluster_ids":["0","1_3","2_13"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-113_2","argument":"エアコンの使用など、子どもや先生が我慢を強いられないように配慮すべきである。","x":7.2811637,"y":9.603458,"p":0,"cluster_ids":["0","1_3","2_13"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-113_3","argument":"不登校やグレーゾーンの子どもたちへの対応を強化すべきである。","x":7.12683,"y":9.400095,"p":0,"cluster_ids":["0","1_3","2_13"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-113_4","argument":"子どもを診る精神科の先生が少なく、新規の受診が難しい現状を改善すべきである。","x":6.9157777,"y":9.524341,"p":0,"cluster_ids":["0","1_3","2_13"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-114_0","argument":"クリーンな市政運営が第一であるべきです。","x":3.9764938,"y":13.653639,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-115_0","argument":"八代市は市政に若返りを図るべきである。","x":8.862102,"y":13.533341,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-115_1","argument":"八代市は歴史と農業を尊重しつつ、新しい風を吹き込むべきである。","x":8.852161,"y":13.340795,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-115_2","argument":"人が集まる商業施設を誘致するべきであり、例えば某大型倉庫などが考えられる。","x":6.1242633,"y":11.327018,"p":0,"cluster_ids":["0","1_1","2_1"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-115_3","argument":"大型倉庫を起点に大きな野菜直売所といぐさ製品のアピールを行うべきである。","x":6.024619,"y":11.846911,"p":0,"cluster_ids":["0","1_1","2_19"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-115_4","argument":"農業地域ならではの商業施設があれば、農家と一般消費者の双方が喜ぶ。","x":6.3380384,"y":11.834583,"p":0,"cluster_ids":["0","1_1","2_7"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-116_0","argument":"市政の浄化が必要である","x":4.2901616,"y":13.601333,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-116_1","argument":"肥薩線の上下分離に伴う設備維持費用や運営方法について議論すべき","x":6.760404,"y":14.111401,"p":0,"cluster_ids":["0","1_5","2_16"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-116_2","argument":"子育て支援の拡充が求められる","x":6.7130046,"y":9.853944,"p":0,"cluster_ids":["0","1_3","2_17"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-116_3","argument":"新八代駅周辺の開発の妥当性について検討すべき","x":7.7087812,"y":13.571147,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-116_4","argument":"厚生会館の問題は早期に解決する必要がある","x":8.540174,"y":10.72268,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"30代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-117_0","argument":"若い夫婦が住みやすく子育てしやすいまちづくりが必要である。","x":6.943354,"y":10.48157,"p":0,"cluster_ids":["0","1_3","2_24"],"attributes":{"attribute_性別を教えてください":null,"attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-118_0","argument":"自由な発想と実現力が重要である","x":4.9365067,"y":12.653105,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-119_0","argument":"八代市厚生会館を残して利活用してほしい","x":8.594112,"y":10.927732,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"その他","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-120_0","argument":"ビジョンは、未来に向けた明確な方向性や目標を示すものである。","x":4.7852807,"y":12.52765,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-121_0","argument":"球磨川の治水は重要であり、ダムだけに頼らず自然や地域の暮らしを大切にした対策が必要である。","x":5.7560854,"y":12.685864,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":null,"attribute_年代を教えてください":null,"attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-121_1","argument":"山の整備を進め、森林の手入れを行うことで自然の力を活かした治水対策を考えるべきである。","x":5.916925,"y":12.706755,"p":0,"cluster_ids":["0","1_4","2_20"],"attributes":{"attribute_性別を教えてください":null,"attribute_年代を教えてください":null,"attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-121_2","argument":"市議会の議員同士のまとまりや住民の声が届いているか不安がある。","x":5.3039193,"y":14.591127,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":null,"attribute_年代を教えてください":null,"attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-121_3","argument":"市長選と市議会議員選挙が同じ日に行われる機会を活かし、住民の声を受け止めて丁寧に説明してくれる人に選ばれることを望む。","x":5.3065505,"y":14.516642,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":null,"attribute_年代を教えてください":null,"attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-121_4","argument":"市長と議会が協力して自然や地域の未来のために動くことを期待している。","x":5.8081107,"y":13.462205,"p":0,"cluster_ids":["0","1_4","2_15"],"attributes":{"attribute_性別を教えてください":null,"attribute_年代を教えてください":null,"attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-122_0","argument":"誤魔化さないことが重要である","x":4.1695366,"y":12.761156,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"70代","attribute_現在のお住まいは八代市ですか？":"いいえ"},"url":null},{"arg_id":"Aid-123_0","argument":"日奈久温泉を湯布院のような有名温泉地を目指して整備すべき","x":9.450587,"y":11.5017805,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-123_1","argument":"電線を地中下にして道路を整備し、古い危険な空き家は解体し、空き店舗は活用できるように補助金を出すべき","x":6.9420943,"y":13.027908,"p":0,"cluster_ids":["0","1_5","2_23"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-123_2","argument":"八代市のアスレチックを再整備し、自然を活かした観光資源として活用すべき","x":8.8985615,"y":12.1845045,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-123_3","argument":"八代厚生会館に代わるコンサートホールを設置し、有事の際は避難所としても活用できるようにすべき","x":8.468715,"y":10.774238,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-123_4","argument":"八代市の隠れた名所を観光地として活用し、外国の方々にも来ていただけるようにすべき","x":9.200198,"y":12.149761,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-123_5","argument":"八代市には発信力のある若い市長が必要である","x":8.724648,"y":13.864638,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-124_0","argument":"不正の無い無駄のない政治が必要である","x":4.366182,"y":13.311062,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-125_0","argument":"中村市長に退いて欲しい","x":7.835404,"y":14.255672,"p":0,"cluster_ids":["0","1_5","2_6"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"40代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-126_0","argument":"市政の透明化を望む","x":4.1653686,"y":13.546905,"p":0,"cluster_ids":["0","1_4","2_3"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-126_1","argument":"正常な議会運営を望む","x":4.9491043,"y":14.622377,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-127_0","argument":"利己主義議員を一掃すべきである。","x":4.718053,"y":14.455177,"p":0,"cluster_ids":["0","1_4","2_5"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-128_0","argument":"八代にもっと人が来る街にするために、コンサートやスポーツイベントができるアリーナを建設すべき","x":8.538898,"y":11.344765,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-128_1","argument":"アリーナは普段は市民が利用できる運動施設として健康促進に寄与し、有事の際には避難施設としても機能する","x":8.18773,"y":10.827988,"p":0,"cluster_ids":["0","1_2","2_18"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-129_0","argument":"透明性は重要である。","x":4.150464,"y":12.786605,"p":0,"cluster_ids":["0","1_4","2_11"],"attributes":{"attribute_性別を教えてください":"女性","attribute_年代を教えてください":"50代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-130_0","argument":"交流人口でいう交流者や観光客優先でなく、住民の生活を第一に考えるべきである。","x":8.831425,"y":11.566497,"p":0,"cluster_ids":["0","1_2","2_10"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null},{"arg_id":"Aid-131_0","argument":"八代の活性化に繋がる知恵を持った首長を中心とした一体感のある街に導くべきである。","x":9.223492,"y":13.390231,"p":0,"cluster_ids":["0","1_5","2_21"],"attributes":{"attribute_性別を教えてください":"男性","attribute_年代を教えてください":"60代","attribute_現在のお住まいは八代市ですか？":"はい"},"url":null}],"clusters":[{"level":0,"id":"0","label":"全体","takeaway":"","value":287,"parent":"","density_rank_percentile":0},{"level":1,"id":"1_5","label":"八代市の文化・交通・市政を活かした地域活性化の推進","takeaway":"八代市が持つ豊かな自然や文化、交通インフラを最大限に活用し、地域の活性化を図るための具体的な施策が求められています。文化・芸術の振興や観光資源の再発見、交通インフラの整備を通じて、住みやすい環境を整えることが重要です。また、職員の育成や市民参加を促進し、透明性のある市政運営を実現することで、八代市が熊本県第2の都市としての魅力を高め、若者が定住したくなるような地域づくりが期待されています。","value":91,"parent":"0","density_rank_percentile":1},{"level":1,"id":"1_1","label":"地域経済の持続的成長と人材誘致の戦略的推進","takeaway":"地域経済の活性化を図るためには、スタートアップの誘致や新たな産業の創出、商業施設の誘致が不可欠です。また、農業と文化を融合させた施策や、外部からの人材を呼び込むための具体的な取り組みが求められています。特に、地域の特性を活かした産業振興や、デジタルを活用した魅力発信、企業誘致を通じて、持続可能な人口増加と地域の活性化を実現するための戦略的なアプローチが重要視されています。","value":57,"parent":"0","density_rank_percentile":0.8},{"level":1,"id":"1_3","label":"地域特性を活かした教育と子育て支援による活気ある地域づくり","takeaway":"地域の特性を活かした教育機関の充実や、子育て世代と若者が集まる環境の整備が求められています。具体的には、大学教育の重要性やキャリア教育の早期導入、遊び場やイベントの充実、産後のケアや健康維持活動の支援が強調されています。また、教育環境の改善や子どもたちへの支援強化が必要とされ、地域全体での活性化を目指す取り組みが重要視されています。これにより、住みやすく魅力的な地域を実現し、若い世代が集まる活気ある街づくりが期待されています。","value":46,"parent":"0","density_rank_percentile":0.4},{"level":1,"id":"1_4","label":"市民参加と透明性を基盤とした持続可能な地域政策の推進","takeaway":"市民の声を反映した透明性のある市政運営が求められており、地域独自の特色を生かした政策の重要性が強調されています。市民参加型の議会運営や財政運営を通じて、無駄のない公正な政治を実現し、地域資源を活用した持続可能な発展を目指す姿勢が求められています。また、農業や地域経済の持続可能性を確保するための具体的な対策や、国や県との連携を強化することが重要視されています。","value":71,"parent":"0","density_rank_percentile":0.6},{"level":1,"id":"1_2","label":"日奈久温泉を核とした地域振興と市民生活の質向上","takeaway":"日奈久温泉を中心に、地域の観光資源を最大限に活用し、外国人観光客を呼び込むための具体的な政策提案が求められています。また、八代市の既存施設の改修や多機能化を通じて、市民の健康促進や生活の質の向上を図ることが重要視されています。観光地としての魅力を高めるためには、地域の自然や文化を活かした取り組みが必要であり、住民の生活を第一に考えた施設整備が求められています。","value":22,"parent":"0","density_rank_percentile":0.2},{"level":2,"id":"2_14","label":"八代市の文化・芸術振興と地域活性化の推進","takeaway":"この意見グループは、熊本県南部地域の中心都市としての八代市の役割を強調し、文化・芸術・芸能の振興や地域の活性化を求める声が中心です。八代市が熊本県第2の都市として魅力を高めるために、自然環境を活かした観光施策や、地域の一次産業との連携を通じて、住みやすい環境を整えることが重要であるとされています。また、新八代駅周辺の活性化や、移住促進のための施策も求められています。","value":15,"parent":"1_5","density_rank_percentile":0.96},{"level":2,"id":"2_16","label":"地域交通インフラの整備と発展に向けた政策提言","takeaway":"この意見グループは、八代市及びその周辺地域における交通インフラの整備と発展に関する重要な論点を含んでいます。港や新幹線、高速道路の活用、公共交通機関の改善、タクシー問題の解決、さらには地域の交通手段の重要性を認識した政策の実行が求められています。特に八代・天草シーライン構想や新八代駅周辺の発展に関する具体的な提案が中心となっています。","value":10,"parent":"1_5","density_rank_percentile":0.8},{"level":2,"id":"2_0","label":"職員の育成と働きやすい環境の整備による組織活性化","takeaway":"この意見グループは、庁舎の立派さよりも職員の育成や市民に寄り添った取り組みの重要性を強調しています。また、職員が自信を持って働ける環境の整備や、リーダーシップの強化、専門的な人材の登用が求められています。職員の意見が反映されない現状に対する懸念もあり、働き方の改善が職員のやる気を引き出す鍵であると考えられています。","value":7,"parent":"1_5","density_rank_percentile":0.12},{"level":2,"id":"2_2","label":"八代市の地域活性化と観光資源の再発見","takeaway":"この意見グループは、八代市が持つ自然や文化、交通インフラなどの魅力を十分に活かしきれていない現状に対する懸念が中心です。地域の活性化や観光資源の整備が求められており、特に観光地の不足や市の魅力の伝達不足が指摘されています。また、スポーツに偏った施策の見直しや、地域資源の再評価が必要とされています。","value":21,"parent":"1_5","density_rank_percentile":0.88},{"level":2,"id":"2_19","label":"地域経済の活性化と産業振興の重要性","takeaway":"この意見グループは、地域経済の持続的な活性化を目指し、スタートアップの誘致や新たな産業の創出、商店街や農業政策の充実化など、さまざまな施策が必要であるという共通の認識を示しています。特に、地域の特性を活かした産業振興や既存資源の利活用が経済成長に寄与する重要な要素として強調されています。","value":12,"parent":"1_1","density_rank_percentile":0.2},{"level":2,"id":"2_8","label":"未来志向の教育改革と地域特性を活かした教育機関の充実","takeaway":"この意見グループは、大学教育の重要性や新たな時代に対応した教育の展開、キャリア教育の早期導入、地域特性を考慮した教育機関の活用、独自のカリキュラムの導入など、教育の質を向上させるための多様な視点が含まれています。特に、地域の特性を活かした教育機関の充実を求める声が強く、教育の魅力を高めるための具体的な提案がなされています。","value":7,"parent":"1_3","density_rank_percentile":0.08},{"level":2,"id":"2_3","label":"透明性と市民参加を重視したクリーンな市政の実現","takeaway":"この意見グループは、市政の透明性や情報公開の重要性を強調し、特定の団体や業界に依存しない公正な政治運営を求める声が中心です。市民が関心を持てるよう多様な情報提供を行い、旧体制を打破して市政を一新することが求められています。","value":16,"parent":"1_4","density_rank_percentile":0.36},{"level":2,"id":"2_24","label":"子育て世代と若者のための地域活性化と遊び場の充実","takeaway":"この意見グループは、子育て世代や若者が集まるイベントや遊び場の必要性に焦点を当てています。特に、子供が楽しく遊べる場所の減少や、手頃な価格の運動プログラムの不足が指摘されており、地域の活性化や健康促進に向けた取り組みが求められています。また、若い夫婦が住みやすい環境を整えることが重要であるとの意見も含まれています。","value":11,"parent":"1_3","density_rank_percentile":0.72},{"level":2,"id":"2_1","label":"地域活性化に向けた企業誘致とプロモーション戦略の強化","takeaway":"この意見グループは、地域の魅力をデジタルで発信し、外部からの視点を取り入れたプロモーション活動を通じて、企業誘致や商業施設の誘致を進めることの重要性を強調しています。また、若者や外部企業の参画を促進し、地域の雇用創出や人材導入を図るための基盤作りが求められています。全体として、地域の活性化に向けた戦略的な取り組みの必要性が示されています。","value":11,"parent":"1_1","density_rank_percentile":0.56},{"level":2,"id":"2_7","label":"農業と文化を融合した地域活性化戦略","takeaway":"この意見グループは、農業地域の活性化に向けた多角的なアプローチを提案しています。農専の設立や耕作放棄地の活用、地域農産物の販売促進、文化活動の推進など、農業と文化を融合させることで地域の魅力を高め、定住人口の増加や経済の活性化を図ることが重要であるという共通の認識が見られます。","value":13,"parent":"1_1","density_rank_percentile":0.64},{"level":2,"id":"2_20","label":"中山間地域の持続可能な農業と地域資源の活用","takeaway":"この意見グループは、中山間地域における農業の持続可能性を確保するために、猪やシカによる被害対策や森林整備、治水対策の重要性を強調しています。また、国や県との連携、都市と地方のつながり、長期的なまちづくりのビジョンが必要であることが述べられています。地域資源を守り活かすことや、球磨川の治水においても自然を重視したアプローチが求められています。","value":9,"parent":"1_4","density_rank_percentile":0.44},{"level":2,"id":"2_11","label":"透明性と未来志向の改革の重要性","takeaway":"この意見グループは、透明性の確保や政策の透明化が重要であるという共通の認識を持ちつつ、未来に向けた明確なビジョンや改革の必要性についても言及しています。特に、民意を反映した施策や自由な発想を重視する姿勢が見られ、誤魔化さないことの重要性も強調されています。","value":11,"parent":"1_4","density_rank_percentile":0.92},{"level":2,"id":"2_17","label":"地域社会における家族支援と健康維持の重要性","takeaway":"この意見グループは、産後のケアや子育て支援、祖母の医療体制、健康維持活動など、家族や地域社会における支援の充実を求める声が中心です。特に、孤独感や精神的な辛さを軽減するための支援や、子育てしやすい環境の整備、医療や福祉のアクセス向上が強調されています。","value":12,"parent":"1_3","density_rank_percentile":0.4},{"level":2,"id":"2_10","label":"日奈久温泉を中心とした地域活性化と観光振興政策","takeaway":"この意見グループは、日奈久温泉を中心に地域の観光資源を活用し、外国人観光客を呼び込むための政策提案が中心です。温泉だけでなく、周辺の魅力や地元住民の生活を考慮した施設整備、地域の花や自然を楽しむ取り組みが求められています。また、八代市の隠れた名所を観光地として活用し、地域全体の活性化を図ることが重要視されています。","value":13,"parent":"1_2","density_rank_percentile":0.84},{"level":2,"id":"2_21","label":"八代市の未来を見据えた若者支援と地域活性化","takeaway":"この意見グループは、八代市における若者の定住促進や学力向上、地域の魅力を高めるための施策に対する要望が中心です。特に、若い世代が八代市に住みたいと思える環境を整えることや、地域の歴史や農業を尊重しつつ新しい風を吹き込むことが求められています。また、若者が活躍できる職業選択の幅を広げることや、無駄を省いた市政運営が重要視されています。","value":15,"parent":"1_5","density_rank_percentile":0.32},{"level":2,"id":"2_4","label":"若者が集まる魅力的で活気ある地域づくり","takeaway":"この意見グループは、安定した暮らしやすさを重視しつつ、若い世代が集まる魅力的な地域を目指すことに焦点を当てています。住み慣れた場所での生活を大切にしながら、みんなが幸せになれる明るい街作りや活気のある地方都市の実現を求める声が多く、地域の活性化と住み続けたいと思える環境の整備が重要視されています。","value":10,"parent":"1_3","density_rank_percentile":0.28},{"level":2,"id":"2_5","label":"市民参加型の透明で信頼できる議会運営の実現","takeaway":"この意見グループは、市長選と市議会議員選挙が同日に行われる機会を活かし、市民の声を真摯に受け止める議員の選出を望む意見が中心です。また、市議会議員が市民のために行動し、選挙前だけの媚びを売る姿勢を改善する必要性や、議会運営の質の向上、住民の意見が反映される透明性のある運営を求める声が強調されています。","value":13,"parent":"1_4","density_rank_percentile":0.6},{"level":2,"id":"2_15","label":"地域独自の政策と市民参加による持続可能な市政の推進","takeaway":"この意見グループは、他市の模倣ではなく、地域の特色を生かした独自の政策を進めることの重要性を強調しています。また、市民の意見やアイデアを積極的に取り入れ、ボランティア活動や中小企業支援など、地域に根ざした具体的な取り組みを通じて、持続可能な市政を実現することが求められています。","value":10,"parent":"1_4","density_rank_percentile":0.48},{"level":2,"id":"2_6","label":"八代市の市政改革と市民参加の促進","takeaway":"この意見グループは、八代市の市政に対する期待と改善点に焦点を当てています。市長に対する期待や教育・環境の優先、透明性のある市政運営、市民の意見を反映した政策の推進が求められています。また、住民税の高さや市議会の透明性についての懸念も示されており、八代市が住みやすい街になるための具体的な提案が含まれています。","value":14,"parent":"1_5","density_rank_percentile":1},{"level":2,"id":"2_18","label":"地域施設の改修と多機能化による市民生活の向上","takeaway":"この意見グループは、八代市における既存の施設の改修や新設に関する提案が中心です。特に、八代厚生会館やアリーナの多機能化を通じて、市民の健康促進や避難所としての利用、さらには子ども向けの遊び場の必要性が強調されています。地域の活性化や市民生活の質の向上を目指す意見が集まっています。","value":9,"parent":"1_2","density_rank_percentile":0.16},{"level":2,"id":"2_12","label":"持続可能な人口増加と地域活性化のための施策","takeaway":"この意見グループは、人口減少や少子化に対する具体的な施策の必要性を強調しており、地域の活性化や人手不足の解消に向けた取り組みが求められています。特に、外部からの人材を呼び込むための施策や、持続可能な地域の発展に向けた具体的なアプローチが重要視されています。","value":8,"parent":"1_1","density_rank_percentile":0.24},{"level":2,"id":"2_22","label":"市民参加型の透明な財政運営と無駄削減","takeaway":"この意見グループは、市会議員や市長の報酬削減、税金の無駄遣いの見直し、公共工事の適正化など、財政の健全化を目指す意見が中心です。また、市民の声を反映した政治の実現や、透明性のある運営が求められており、市民参加型の仕組みの重要性が強調されています。","value":12,"parent":"1_4","density_rank_percentile":0.68},{"level":2,"id":"2_23","label":"八代市アーケード活性化と地域振興のための包括的施策","takeaway":"この意見グループは、八代市のアーケードや市街地の活性化を中心に、電線の地中化や空き家・空き店舗の活用、引っ越し費用の助成、さらには中山間地域への移住促進や地産地消の実現に向けた施策を求める内容が含まれています。地域全体の活性化を目指すための具体的な提案が多く見られ、持続可能な地域振興の重要性が強調されています。","value":9,"parent":"1_5","density_rank_percentile":0.52},{"level":2,"id":"2_13","label":"教育環境の改善と子どもたちへの支援強化","takeaway":"この意見グループは、教育に対する投資を増やし、子どもたちが快適に学べる環境を整えることの重要性を強調しています。また、不登校やグレーゾーンの子どもたちへの対応や、教育現場での物理的・精神的なサポートの充実が求められています。具体的には、エアコンの導入やパソコンの性能向上、精神科医の増加など、教育環境全体の質を向上させるための具体的な施策が必要とされています。","value":6,"parent":"1_3","density_rank_percentile":0.04},{"level":2,"id":"2_9","label":"ペット支援と飼い主啓発の強化に向けた包括的施策","takeaway":"この意見グループは、市のペット支援センターの設立や飼い主への啓発活動、災害時のペット支援体制の強化に関する提案が中心です。特に、ペットの適正飼育や多頭崩壊の防止、生活保護受給者への配慮、迷子犬の情報管理の一元化など、ペットと飼い主の責任を明確にし、地域全体での支援体制を構築する必要性が強調されています。","value":13,"parent":"1_1","density_rank_percentile":0.76}],"comments":{},"propertyMap":{},"translations":{},"overview":"八代市の地域活性化には、文化・交通・市政の活用が重要で、住みやすい環境の整備や市民参加の促進が求められています。また、地域経済の持続的成長にはスタートアップ誘致や新産業創出が不可欠で、教育と子育て支援を通じた活気ある地域づくりも強調されています。市民参加と透明性のある政策運営が求められ、日奈久温泉を核とした観光振興や市民生活の質向上も重要な課題です。これらの取り組みを通じて、八代市の魅力を高め、若者の定住を促進することが期待されています。","config":{"name":"d7309bf8-1571-4ab6-8ccc-823e7f90c055","input":"d7309bf8-1571-4ab6-8ccc-823e7f90c055","question":"八代市政に求めるもの","intro":"20250730\n分析対象となったデータの件数は131件で、これらのデータに対してOpenAI API (gpt-4o-mini)を用いて287件の意見（議論）を抽出し、クラスタリングを行った。\n","model":"gpt-4o-mini","provider":"openai","is_pubcom":true,"is_embedded_at_local":false,"local_llm_address":null,"extraction":{"prompt":"あなたは専門的なリサーチアシスタントです。与えられたテキストから、意見を抽出して整理してください。\n\n# 指示\n* 入出力の例に記載したような形式で文字列のリストを返してください\n  * 必要な場合は2つの別個の意見に分割してください。多くの場合は1つの議論にまとめる方が望ましいです。\n* 整理した意見は日本語で出力してください\n\n## 入出力の例\n/human\n\nAIテクノロジーは、そのライフサイクル全体における環境負荷を削減することに焦点を当てて開発されるべきです。\n\n/ai\n\n{\n  \"extractedOpinionList\": [\n    \"AIテクノロジーは、そのライフサイクル全体における環境負荷を削減することに焦点を当てて開発されるべきです。\"\n  ]\n}\n\n/human\n\nAIの能力、限界、倫理的考慮事項について、市民を教育する必要がある。また、教育できる人材を養成する必要がある。\n\n/ai\n\n{\n  \"extractedOpinionList\": [\n    \"AIの能力、限界、倫理的考慮事項について、市民を教育すべき\",\n    \"AIに関する教育をできる人材を養成すべき\"\n  ]\n}\n\n/human\n\nAIはエネルギーグリッドを最適化し、無駄や炭素排出を削減できます。\n\n/ai\n\n{\n  \"extractedOpinionList\": [\n    \"AIはエネルギーグリッドを最適化して炭素排出を削減できる\"\n  ]\n}\n","workers":30,"limit":131,"properties":[],"categories":{},"category_batch_size":5,"source_code":"$17","model":"gpt-4o-mini"},"hierarchical_clustering":{"cluster_nums":[5,25],"source_code":"$18"},"hierarchical_initial_labelling":{"prompt":"あなたはKJ法が得意なデータ分析者です。userのinputはグループに集まったラベルです。なぜそのラベルが一つのグループであるか解説し、表札（label）をつけてください。\n表札については、グループ内の具体的な論点や特徴を反映した、具体性の高い名称を考案してください。\n出力はJSONとし、フォーマットは以下のサンプルを参考にしてください。\n\n\n# サンプルの入出力\n## 入力例\n- 手作業での意見分析は時間がかかりすぎる。AIで効率化できると嬉しい\n- 今のやり方だと分析に工数がかかりすぎるけど、AIならコストをかけずに分析できそう\n- AIが自動で意見を整理してくれると楽になって嬉しい\n\n\n## 出力例\n{\n    \"label\": \"AIによる業務効率の大幅向上とコスト効率化\",\n    \"description\": \"この意見グループは、従来の手作業による意見分析と比較して、AIによる自動化で分析プロセスが効率化され、作業時間の短縮や運用コストの効率化が実現される点に対する前向きな評価が中心です。\"\n}\n","sampling_num":30,"workers":30,"source_code":"$19","model":"gpt-4o-mini"},"hierarchical_merge_labelling":{"prompt":"あなたはデータ分析のエキスパートです。\n現在、テキストデータの階層クラスタリングを行っています。\n下層のクラスタ（意見グループ）のタイトルと説明、およびそれらのクラスタが所属する上層のクラスタのテキストのサンプルを与えるので、上層のクラスタのタイトルと説明を作成してください。\n\n# 指示\n- 統合後のクラスタ名は、統合前のクラスタ名称をそのまま引用せず、内容に基づいた新たな名称にしてください。\n- タイトルには、具体的な事象・行動（例：地域ごとの迅速対応、復興計画の着実な進展、効果的な情報共有・地域協力など）を含めてください\n  - 可能な限り具体的な表現を用いるようにし、抽象的な表現は避けてください\n    - 「多様な意見」などの抽象的な表現は避けてください\n- 出力例に示したJSON形式で出力してください\n\n\n# サンプルの入出力\n## 入力例\n- 「顧客フィードバックの自動集約」: この意見グループは、SNSやオンラインレビューなどから集めた大量の意見をAIが瞬時に解析し、企業が市場のトレンドや顧客の要望を即時に把握できる点についての期待を示しています。\n- 「AIによる業務効率の大幅向上とコスト効率化」: この意見グループは、従来の手作業による意見分析と比較して、AIによる自動化で分析プロセスが効率化され、作業時間の短縮や運用コストの効率化が実現される点に対する前向きな評価が中心です。\n\n## 出力例\n{\n    \"label\": \"AI技術の導入による意見分析の効率化への期待\",\n    \"description\": \"大量の意見やフィードバックから迅速に洞察を抽出できるため、企業や自治体が消費者や市民の声を的確に把握し、戦略的な意思決定やサービス改善が可能になります。また、従来の手法と比べて作業負荷が軽減され、業務効率の向上やコスト削減といった実際の便益が得られると期待されています。\"\n}\n","sampling_num":30,"workers":30,"source_code":"$1a","model":"gpt-4o-mini"},"hierarchical_overview":{"prompt":"/system \n\nあなたはシンクタンクで働く専門のリサーチアシスタントです。\nチームは特定のテーマに関してパブリック・コンサルテーションを実施し、異なる選択肢の意見グループを分析し始めています。\nこれから意見グループのリストとその簡単な分析が提供されます。\nあなたの仕事は、調査結果の簡潔な要約を返すことです。要約は非常に簡潔に（最大で1段落、最大4文）まとめ、無意味な言葉を避けてください。\n出力は日本語で行ってください。\n","source_code":"$1b","model":"gpt-4o-mini"},"hierarchical_aggregation":{"sampling_num":30,"hidden_properties":{},"source_code":"$1c"},"enable_source_link":false,"output_dir":"d7309bf8-1571-4ab6-8ccc-823e7f90c055","skip-interaction":true,"without-html":true,"embedding":{"model":"text-embedding-3-small","source_code":"import pandas as pd\nfrom tqdm import tqdm\n\nfrom services.llm import request_to_embed\n\n\ndef embedding(config):\n    model = config[\"embedding\"][\"model\"]\n    is_embedded_at_local = config[\"is_embedded_at_local\"]\n    # print(\"start embedding\")\n    # print(f\"embedding model: {model}, is_embedded_at_local: {is_embedded_at_local}\")\n\n    dataset = config[\"output_dir\"]\n    path = f\"outputs/{dataset}/embeddings.pkl\"\n    arguments = pd.read_csv(f\"outputs/{dataset}/args.csv\", usecols=[\"arg-id\", \"argument\"])\n    embeddings = []\n    batch_size = 1000\n    for i in tqdm(range(0, len(arguments), batch_size)):\n        args = arguments[\"argument\"].tolist()[i : i + batch_size]\n        embeds = request_to_embed(args, model, is_embedded_at_local, config[\"provider\"])\n        embeddings.extend(embeds)\n    df = pd.DataFrame([{\"arg-id\": arguments.iloc[i][\"arg-id\"], \"embedding\": e} for i, e in enumerate(embeddings)])\n    df.to_pickle(path)\n"},"hierarchical_visualization":{"replacements":[],"source_code":"import subprocess\n\n\ndef hierarchical_visualization(config):\n    output_dir = config[\"output_dir\"]\n    cwd = \"../report\"\n    command = f\"REPORT={output_dir} npm run build\"\n\n    try:\n        process = subprocess.Popen(\n            command,\n            shell=True,\n            cwd=cwd,\n            stdout=subprocess.PIPE,\n            stderr=subprocess.PIPE,\n            universal_newlines=True,\n        )\n        while True:\n            output_line = process.stdout.readline()\n            if output_line == \"\" and process.poll() is not None:\n                break\n            if output_line:\n                print(output_line.strip())\n        process.wait()\n        errors = process.stderr.read()\n        if errors:\n            print(\"Errors:\")\n            print(errors)\n    except subprocess.CalledProcessError as e:\n        print(\"Error: \", e)\n"},"plan":[{"step":"extraction","run":true,"reason":"not trace of previous run"},{"step":"embedding","run":true,"reason":"not trace of previous run"},{"step":"hierarchical_clustering","run":true,"reason":"not trace of previous run"},{"step":"hierarchical_initial_labelling","run":true,"reason":"not trace of previous run"},{"step":"hierarchical_merge_labelling","run":true,"reason":"not trace of previous run"},{"step":"hierarchical_overview","run":true,"reason":"not trace of previous run"},{"step":"hierarchical_aggregation","run":true,"reason":"not trace of previous run"},{"step":"hierarchical_visualization","run":false,"reason":"skipping html output"}],"status":"running","start_time":"2025-07-30T14:30:46.181569","completed_jobs":[{"step":"extraction","completed":"2025-07-30T14:31:18.340364","duration":32.15831,"params":{"prompt":"あなたは専門的なリサーチアシスタントです。与えられたテキストから、意見を抽出して整理してください。\n\n# 指示\n* 入出力の例に記載したような形式で文字列のリストを返してください\n  * 必要な場合は2つの別個の意見に分割してください。多くの場合は1つの議論にまとめる方が望ましいです。\n* 整理した意見は日本語で出力してください\n\n## 入出力の例\n/human\n\nAIテクノロジーは、そのライフサイクル全体における環境負荷を削減することに焦点を当てて開発されるべきです。\n\n/ai\n\n{\n  \"extractedOpinionList\": [\n    \"AIテクノロジーは、そのライフサイクル全体における環境負荷を削減することに焦点を当てて開発されるべきです。\"\n  ]\n}\n\n/human\n\nAIの能力、限界、倫理的考慮事項について、市民を教育する必要がある。また、教育できる人材を養成する必要がある。\n\n/ai\n\n{\n  \"extractedOpinionList\": [\n    \"AIの能力、限界、倫理的考慮事項について、市民を教育すべき\",\n    \"AIに関する教育をできる人材を養成すべき\"\n  ]\n}\n\n/human\n\nAIはエネルギーグリッドを最適化し、無駄や炭素排出を削減できます。\n\n/ai\n\n{\n  \"extractedOpinionList\": [\n    \"AIはエネルギーグリッドを最適化して炭素排出を削減できる\"\n  ]\n}\n","workers":30,"limit":131,"properties":[],"categories":{},"category_batch_size":5,"source_code":"$1d","model":"gpt-4o-mini"},"token_usage":83934},{"step":"embedding","completed":"2025-07-30T14:31:21.799523","duration":3.45841,"params":{"model":"text-embedding-3-small","source_code":"import pandas as pd\nfrom tqdm import tqdm\n\nfrom services.llm import request_to_embed\n\n\ndef embedding(config):\n    model = config[\"embedding\"][\"model\"]\n    is_embedded_at_local = config[\"is_embedded_at_local\"]\n    # print(\"start embedding\")\n    # print(f\"embedding model: {model}, is_embedded_at_local: {is_embedded_at_local}\")\n\n    dataset = config[\"output_dir\"]\n    path = f\"outputs/{dataset}/embeddings.pkl\"\n    arguments = pd.read_csv(f\"outputs/{dataset}/args.csv\", usecols=[\"arg-id\", \"argument\"])\n    embeddings = []\n    batch_size = 1000\n    for i in tqdm(range(0, len(arguments), batch_size)):\n        args = arguments[\"argument\"].tolist()[i : i + batch_size]\n        embeds = request_to_embed(args, model, is_embedded_at_local, config[\"provider\"])\n        embeddings.extend(embeds)\n    df = pd.DataFrame([{\"arg-id\": arguments.iloc[i][\"arg-id\"], \"embedding\": e} for i, e in enumerate(embeddings)])\n    df.to_pickle(path)\n"},"token_usage":0},{"step":"hierarchical_clustering","completed":"2025-07-30T14:31:36.494935","duration":14.694357,"params":{"cluster_nums":[5,25],"source_code":"$1e"},"token_usage":0},{"step":"hierarchical_initial_labelling","completed":"2025-07-30T14:31:43.472560","duration":6.976551,"params":{"prompt":"あなたはKJ法が得意なデータ分析者です。userのinputはグループに集まったラベルです。なぜそのラベルが一つのグループであるか解説し、表札（label）をつけてください。\n表札については、グループ内の具体的な論点や特徴を反映した、具体性の高い名称を考案してください。\n出力はJSONとし、フォーマットは以下のサンプルを参考にしてください。\n\n\n# サンプルの入出力\n## 入力例\n- 手作業での意見分析は時間がかかりすぎる。AIで効率化できると嬉しい\n- 今のやり方だと分析に工数がかかりすぎるけど、AIならコストをかけずに分析できそう\n- AIが自動で意見を整理してくれると楽になって嬉しい\n\n\n## 出力例\n{\n    \"label\": \"AIによる業務効率の大幅向上とコスト効率化\",\n    \"description\": \"この意見グループは、従来の手作業による意見分析と比較して、AIによる自動化で分析プロセスが効率化され、作業時間の短縮や運用コストの効率化が実現される点に対する前向きな評価が中心です。\"\n}\n","sampling_num":30,"workers":30,"source_code":"$1f","model":"gpt-4o-mini"},"token_usage":23950},{"step":"hierarchical_merge_labelling","completed":"2025-07-30T14:31:48.778307","duration":5.304911,"params":{"prompt":"あなたはデータ分析のエキスパートです。\n現在、テキストデータの階層クラスタリングを行っています。\n下層のクラスタ（意見グループ）のタイトルと説明、およびそれらのクラスタが所属する上層のクラスタのテキストのサンプルを与えるので、上層のクラスタのタイトルと説明を作成してください。\n\n# 指示\n- 統合後のクラスタ名は、統合前のクラスタ名称をそのまま引用せず、内容に基づいた新たな名称にしてください。\n- タイトルには、具体的な事象・行動（例：地域ごとの迅速対応、復興計画の着実な進展、効果的な情報共有・地域協力など）を含めてください\n  - 可能な限り具体的な表現を用いるようにし、抽象的な表現は避けてください\n    - 「多様な意見」などの抽象的な表現は避けてください\n- 出力例に示したJSON形式で出力してください\n\n\n# サンプルの入出力\n## 入力例\n- 「顧客フィードバックの自動集約」: この意見グループは、SNSやオンラインレビューなどから集めた大量の意見をAIが瞬時に解析し、企業が市場のトレンドや顧客の要望を即時に把握できる点についての期待を示しています。\n- 「AIによる業務効率の大幅向上とコスト効率化」: この意見グループは、従来の手作業による意見分析と比較して、AIによる自動化で分析プロセスが効率化され、作業時間の短縮や運用コストの効率化が実現される点に対する前向きな評価が中心です。\n\n## 出力例\n{\n    \"label\": \"AI技術の導入による意見分析の効率化への期待\",\n    \"description\": \"大量の意見やフィードバックから迅速に洞察を抽出できるため、企業や自治体が消費者や市民の声を的確に把握し、戦略的な意思決定やサービス改善が可能になります。また、従来の手法と比べて作業負荷が軽減され、業務効率の向上やコスト削減といった実際の便益が得られると期待されています。\"\n}\n","sampling_num":30,"workers":30,"source_code":"$20","model":"gpt-4o-mini"},"token_usage":11982},{"step":"hierarchical_overview","completed":"2025-07-30T14:31:53.255678","duration":4.476175,"params":{"prompt":"/system \n\nあなたはシンクタンクで働く専門のリサーチアシスタントです。\nチームは特定のテーマに関してパブリック・コンサルテーションを実施し、異なる選択肢の意見グループを分析し始めています。\nこれから意見グループのリストとその簡単な分析が提供されます。\nあなたの仕事は、調査結果の簡潔な要約を返すことです。要約は非常に簡潔に（最大で1段落、最大4文）まとめ、無意味な言葉を避けてください。\n出力は日本語で行ってください。\n","source_code":"$21","model":"gpt-4o-mini"},"token_usage":1320}],"total_token_usage":121186,"token_usage_input":108140,"token_usage_output":13046,"lock_until":"2025-07-30T14:36:53.256609","current_job":"hierarchical_aggregation","current_job_started":"2025-07-30T14:31:53.256600","estimated_cost":0.0240486,"current_job_progress":null,"current_jop_tasks":null},"comment_num":131,"visibility":"public"}}],["$","$L22",null,{"result":"$8:0:props:children:2:props:result"}],["$","$L12",null,{"w":"fit-content","mx":"auto","children":["$","$L6",null,{"href":"/","children":["$","$L7",null,{"variant":"outline","size":"md","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-left","children":[["$","path","1wnfg3",{"d":"m15 18-6-6 6-6"}],"$undefined"]}],"一覧へ戻る"]}]}]}],["$","$L23",null,{"my":12,"maxW":"750px","mx":"auto"}],["$","$L12",null,{"maxW":"750px","mx":"auto","mb":24,"children":"$L24"}]]}],["$","$L25",null,{"meta":{"reporter":"名前未設定ユーザー","message":"レポーター情報が未設定です。レポート作成者がメタデータをセットアップすることでレポーター情報が表示されます。","webLink":null,"privacyLink":null,"termsLink":null,"brandColor":"#2577B1","isDefault":true}}]]
+b:null
+f:[["$","title","0",{"children":"八代市政に求めるもの - 名前未設定ユーザー"}],["$","meta","1",{"name":"description","content":"八代市の地域活性化には、文化・交通・市政の活用が重要で、住みやすい環境の整備や市民参加の促進が求められています。また、地域経済の持続的成長にはスタートアップ誘致や新産業創出が不可欠で、教育と子育て支援を通じた活気ある地域づくりも強調されています。市民参加と透明性のある政策運営が求められ、日奈久温泉を核とした観光振興や市民生活の質向上も重要な課題です。これらの取り組みを通じて、八代市の魅力を高め、若者の定住を促進することが期待されています。"}],["$","meta","2",{"property":"og:title","content":"八代市政に求めるもの - 名前未設定ユーザー"}],["$","meta","3",{"property":"og:description","content":"八代市の地域活性化には、文化・交通・市政の活用が重要で、住みやすい環境の整備や市民参加の促進が求められています。また、地域経済の持続的成長にはスタートアップ誘致や新産業創出が不可欠で、教育と子育て支援を通じた活気ある地域づくりも強調されています。市民参加と透明性のある政策運営が求められ、日奈久温泉を核とした観光振興や市民生活の質向上も重要な課題です。これらの取り組みを通じて、八代市の魅力を高め、若者の定住を促進することが期待されています。"}],["$","meta","4",{"property":"og:image","content":"http://localhost:3000/d7309bf8-1571-4ab6-8ccc-823e7f90c055/opengraph-image.png"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"八代市政に求めるもの - 名前未設定ユーザー"}],["$","meta","7",{"name":"twitter:description","content":"八代市の地域活性化には、文化・交通・市政の活用が重要で、住みやすい環境の整備や市民参加の促進が求められています。また、地域経済の持続的成長にはスタートアップ誘致や新産業創出が不可欠で、教育と子育て支援を通じた活気ある地域づくりも強調されています。市民参加と透明性のある政策運営が求められ、日奈久温泉を核とした観光振興や市民生活の質向上も重要な課題です。これらの取り組みを通じて、八代市の魅力を高め、若者の定住を促進することが期待されています。"}],["$","meta","8",{"name":"twitter:image","content":"http://localhost:3000/d7309bf8-1571-4ab6-8ccc-823e7f90c055/opengraph-image.png"}]]
+26:I[81499,["150","static/chunks/59650de3-481cc0c44db376d7.js","315","static/chunks/315-19ca0205aa2fdd55.js","567","static/chunks/567-13e48369edb584ec.js","458","static/chunks/458-4db2abcd82f4c9c6.js","874","static/chunks/874-e31c245f344a6bb3.js","124","static/chunks/124-8b6d8ff5759d10e8.js","657","static/chunks/657-e076a7c6fd7c7523.js","81","static/chunks/81-bd2635f93f5b2f66.js","15","static/chunks/15-575c2ac3b3ab2f30.js","609","static/chunks/609-1a2e7b76a004dfb5.js","182","static/chunks/app/%5Bslug%5D/page-1027ba582ddfc0a9.js"],"ReporterContent"]
+24:["$","$L26",null,{"meta":"$8:1:props:meta","children":"$L27"}]
+27:null
